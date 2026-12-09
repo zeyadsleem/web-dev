@@ -4035,7 +4035,7 @@
             {
               "type": "paragraph",
               "text": "لا تتضمّن عناوين URL النسبية بروتوكولاً أو اسم نطاق. وهي \"نسبية\" للملف الحالي. ‫MLW هو موقع إلكتروني من صفحة واحدة، ولكن سلسلة HTML هذه تتضمّن عدة أقسام. من أجل الربط من هذه الصفحة إلى درس السمات، يتم استخدام عنوان URL نسبي <a href=\"../attributes/\">Attributes</a>.",
-              "html": "<p>لا تتضمّن عناوين URL النسبية بروتوكولاً أو اسم نطاق. وهي \"نسبية\" للملف الحالي. ‫MLW هو موقع إلكتروني من صفحة واحدة،\nولكن سلسلة HTML هذه تتضمّن عدة أقسام. من أجل الربط من هذه الصفحة إلى درس السمات، يتم استخدام عنوان URL نسبي <code>&lt;a href=\"../attributes/\"&gt;Attributes&lt;/a&gt;</code>.</p>"
+              "html": "<p>لا تتضمّن عناوين URL النسبية بروتوكولاً أو اسم نطاق. وهي \"نسبية\" للملف الحالي. ‫MLW هو موقع إلكتروني من صفحة واحدة،\nولكن سلسلة HTML هذه تتضمّن عدة أقسام. من أجل الربط من هذه الصفحة إلى درس السمات، يتم استخدام عنوان URL نسبي <code>&lt;a href=\"/lessons/html/attributes\"&gt;Attributes&lt;/a&gt;</code>.</p>"
             },
             {
               "type": "paragraph",
@@ -7338,7 +7338,7 @@
               "type": "image",
               "text": "لقطة شاشة لبرنامج الترميز السابق كما هو موضّح في نموذج كائن المستند (DOM).",
               "alt": "لقطة شاشة لبرنامج الترميز السابق كما هو موضّح في نموذج كائن المستند (DOM).",
-              "url": "https://web.dev/static/learn/html/template/image/a-screenshot-the-previou-1110fc490024e.png?hl=ar"
+              "url": "https://web.dev/static/learn/html/template/image/codepen-dom.png?hl=ar"
             },
             {
               "type": "paragraph",
@@ -7457,7 +7457,7 @@
               "type": "image",
               "text": "لقطة شاشة في &quot;أدوات مطوري البرامج&quot; تعرض محتوى النموذج المستنسخ في كل عنصر مخصّص.",
               "alt": "لقطة شاشة في &quot;أدوات مطوري البرامج&quot; تعرض محتوى النموذج المستنسخ في كل عنصر مخصّص.",
-              "url": "https://web.dev/static/learn/html/template/image/devtools-screenshot-showi-f52a762b2442f.png?hl=ar"
+              "url": "https://web.dev/static/learn/html/template/image/devtools-screenshot.png?hl=ar"
             },
             {
               "type": "paragraph",
@@ -10791,8 +10791,8 @@
             },
             {
               "type": "paragraph",
-              "text": "تبحث خدمة مقارنة الأسعار (CSS) هذه عن جميع العناصر التي تحتوي على سمة data-type بقيمة primary، على النحو التالي:",
-              "html": "<p>تبحث خدمة مقارنة الأسعار (CSS) هذه عن جميع العناصر التي تحتوي على سمة <code>data-type</code> بقيمة <code>primary</code>، على النحو التالي:</p>"
+              "text": "تبحث CSS هذه عن جميع العناصر التي تحتوي على سمة data-type بقيمة primary، على النحو التالي:",
+              "html": "<p>تبحث CSS هذه عن جميع العناصر التي تحتوي على سمة <code>data-type</code> بقيمة <code>primary</code>، على النحو التالي:</p>"
             },
             {
               "type": "code",
@@ -11664,8 +11664,8 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "يمكن أيضًا تضمين قواعد المجموعات الشرطية في خدمة مقارنة الأسعار (CSS)، مثل @container و@media و@supports و@layer.",
-              "html": "<p>يمكن أيضًا تضمين قواعد المجموعات الشرطية في خدمة مقارنة الأسعار (CSS)، مثل <code>@container</code> و<code>@media</code> و<code>@supports</code> و<code>@layer</code>.</p>"
+              "text": "يمكن أيضًا تضمين قواعد المجموعات الشرطية في CSS، مثل @container و@media و@supports و@layer.",
+              "html": "<p>يمكن أيضًا تضمين قواعد المجموعات الشرطية في CSS، مثل <code>@container</code> و<code>@media</code> و<code>@supports</code> و<code>@layer</code>.</p>"
             },
             {
               "type": "code",
@@ -11997,8 +11997,8 @@
             },
             {
               "type": "paragraph",
-              "text": "تجعل id خدمة مقارنة الأسعار (CSS) أكثر تحديدًا، ولذلك، ستلغي الأنماط المطبّقة على معرّف معيّن الأنماط المطبّقة بطرق أخرى كثيرة. وهذا هو أحد الأسباب التي تجعل من غير المستحسن بشكل عام إرفاق الأنماط بعنصر id. وقد يصعّب ذلك استبدال هذا النمط بأسلوب آخر.",
-              "html": "<p>تجعل <code>id</code> خدمة مقارنة الأسعار (CSS) أكثر تحديدًا،\nولذلك، ستلغي الأنماط المطبّقة على معرّف معيّن الأنماط المطبّقة بطرق أخرى كثيرة.\nوهذا هو أحد الأسباب التي تجعل من غير المستحسن بشكل عام إرفاق الأنماط بعنصر <code>id</code>.\nوقد يصعّب ذلك استبدال هذا النمط بأسلوب آخر.</p>"
+              "text": "تجعل id CSS أكثر تحديدًا، ولذلك، ستلغي الأنماط المطبّقة على معرّف معيّن الأنماط المطبّقة بطرق أخرى كثيرة. وهذا هو أحد الأسباب التي تجعل من غير المستحسن بشكل عام إرفاق الأنماط بعنصر id. وقد يصعّب ذلك استبدال هذا النمط بأسلوب آخر.",
+              "html": "<p>تجعل <code>id</code> CSS أكثر تحديدًا،\nولذلك، ستلغي الأنماط المطبّقة على معرّف معيّن الأنماط المطبّقة بطرق أخرى كثيرة.\nوهذا هو أحد الأسباب التي تجعل من غير المستحسن بشكل عام إرفاق الأنماط بعنصر <code>id</code>.\nوقد يصعّب ذلك استبدال هذا النمط بأسلوب آخر.</p>"
             }
           ]
         },
@@ -12979,7 +12979,7 @@
     },
     {
       "url": "https://web.dev/learn/css/inheritance",
-      "title": "Inheritance",
+      "title": "الوراثة",
       "id": "css/inheritance",
       "position": 6,
       "courseId": "css",
@@ -12987,17 +12987,17 @@
       "sections": [
         {
           "id": "introduction",
-          "title": "Introduction",
+          "title": "مقدمة",
           "blocks": []
         },
         {
           "id": "the-css-podcast---005:-inheritance",
-          "title": "The CSS Podcast - 005: Inheritance",
+          "title": "بودكاست CSS - 005: الوراثة",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Say you just wrote some CSS to make elements look like a button.",
-              "html": "<p>Say you just wrote some CSS to make elements look like a button.</p>"
+              "text": "لنفترض أنّك كتبت للتو بعض أكواد CSS لتجعل العناصر تبدو كزر.",
+              "html": "<p>لنفترض أنّك كتبت للتو بعض أكواد CSS لتجعل العناصر تبدو كزر.</p>"
             },
             {
               "type": "code",
@@ -13011,13 +13011,13 @@
             },
             {
               "type": "paragraph",
-              "text": "You then add a link element to an article of content, with a class value of .my-button. However there's an issue, the text is not the color that you expected it to be. How did this happen?",
-              "html": "<p>You then add a link element to an article of content,\nwith a <code>class</code> value of <code>.my-button</code>. However there's an issue,\nthe text is not the color that you expected it to be. How did this happen?</p>"
+              "text": "ثم تضيف عنصر رابط إلى مقالة، مع قيمة class هي .my-button. لكن هناك مشكلة: لون النص ليس اللون الذي توقّعته. كيف حدث ذلك؟",
+              "html": "<p>ثم تضيف عنصر رابط إلى مقالة، مع قيمة <code>class</code> هي <code>.my-button</code>.\nلكن هناك مشكلة: لون النص ليس اللون الذي توقّعته. كيف حدث ذلك؟</p>"
             },
             {
               "type": "paragraph",
-              "text": "Some CSS properties inherit if you don't specify a value for them. In the case of this button, it inherited the color from this CSS:",
-              "html": "<p>Some CSS properties inherit if you don't specify a value for them.\nIn the case of this button, it <strong>inherited</strong> the <code>color</code> from this CSS:</p>"
+              "text": "تُورَّث بعض خصائص CSS إذا لم تحدّد لها قيمة. في حالة هذا الزر، ورث قيمة color من كود CSS هذا:",
+              "html": "<p>تُورَّث بعض خصائص CSS إذا لم تحدّد لها قيمة.\nفي حالة هذا الزر، <strong>ورث</strong> قيمة <code>color</code> من كود CSS هذا:</p>"
             },
             {
               "type": "code",
@@ -13026,8 +13026,8 @@
             },
             {
               "type": "paragraph",
-              "text": "In this lesson you'll learn why that happens and how inheritance is a powerful feature to help you write less CSS.",
-              "html": "<p>In this lesson you'll learn why that happens and\nhow inheritance is a powerful feature to help you write less CSS.</p>"
+              "text": "في هذا الدرس ستتعرّف على سبب حدوث ذلك، وكيف تمثّل الوراثة ميزة قوية تساعدك على كتابة CSS أقل.",
+              "html": "<p>في هذا الدرس ستتعرّف على سبب حدوث ذلك،\nوكيف تمثّل الوراثة ميزة قوية تساعدك على كتابة CSS أقل.</p>"
             },
             {
               "type": "embed",
@@ -13038,12 +13038,12 @@
         },
         {
           "id": "inheritance_flow",
-          "title": "Inheritance flow",
+          "title": "تدفّق الوراثة",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Take a look at how inheritance works, using this snippet of HTML:",
-              "html": "<p>Take a look at how inheritance works,\nusing this snippet of HTML:</p>"
+              "text": "لنلقِ نظرة على طريقة عمل الوراثة، باستخدام مقطع HTML هذا:",
+              "html": "<p>لنلقِ نظرة على طريقة عمل الوراثة،\nباستخدام مقطع HTML هذا:</p>"
             },
             {
               "type": "code",
@@ -13052,8 +13052,8 @@
             },
             {
               "type": "paragraph",
-              "text": "The root element (<html>) won't inherit anything because it's the first element in the document. Add some CSS on the HTML element, and it starts to cascade down the document.",
-              "html": "<p>The root element (<code>&lt;html&gt;</code>) won't inherit anything because it's the first\nelement in the document. Add some CSS on the HTML element, and it starts to\ncascade down the document.</p>"
+              "text": "لا يرث العنصر الجذر (<html>) أي شيء لأنّه أول عنصر في المستند. أضف بعض كود CSS على عنصر HTML، وسيبدأ بالانتقال إلى أسفل المستند.",
+              "html": "<p>لا يرث العنصر الجذر (<code>&lt;html&gt;</code>) أي شيء لأنّه أول عنصر في المستند. أضف بعض كود CSS على عنصر HTML، وسيبدأ بالانتقال إلى أسفل المستند.</p>"
             },
             {
               "type": "code",
@@ -13067,8 +13067,8 @@
             },
             {
               "type": "paragraph",
-              "text": "The color property is inherited by default by other elements. The html element has color: lightslategray, therefore all elements that can inherit color will now have a color of lightslategray.",
-              "html": "<p>The <code>color</code> property is inherited by default by other elements.\nThe <code>html</code> element has <code>color: lightslategray</code>, therefore all elements that can\ninherit color will now have a color of <code>lightslategray</code>.</p>"
+              "text": "تُورَّث الخاصية color تلقائيًا إلى العناصر الأخرى. لدى العنصر html القيمة color: lightslategray، ولذلك فإنّ كل العناصر التي يمكنها وراثة اللون سيكون لونها lightslategray.",
+              "html": "<p>تُورَّث الخاصية <code>color</code> تلقائيًا إلى العناصر الأخرى.\nلدى العنصر <code>html</code> القيمة <code>color: lightslategray</code>، ولذلك فإنّ كل العناصر التي يمكنها وراثة اللون سيكون لونها <code>lightslategray</code>.</p>"
             },
             {
               "type": "code",
@@ -13082,8 +13082,8 @@
             },
             {
               "type": "callout",
-              "text": "Note: Because this demo sets the font size on the body element, the html element's font size is still the initial size set by the browser (the user agent stylesheet). The article and p elements inherit the font size declared for body, as inherentence only cascades downwards.",
-              "html": "<strong>Note:</strong><span> Because this demo sets the font size on the <code>body</code> element, the\n<code>html</code> element's font size is still the initial size set by the browser (the\nuser agent stylesheet). The <code>article</code> and <code>p</code> elements inherit the font size\ndeclared for <code>body</code>, as inherentence only cascades downwards.</span>"
+              "text": "ملاحظة: بما أنّ هذا العرض التوضيحي يحدّد حجم الخط على العنصر body، فإنّ حجم خط العنصر html يبقى الحجم الأوّلي الذي يحدّده المتصفّح (ورقة أنماط وكيل المستخدم). يرث العنصران article وp حجم الخط المعلَن للعنصر body، لأنّ الوراثة تنتقل إلى الأسفل فقط.",
+              "html": "<strong>ملاحظة:</strong><span> بما أنّ هذا العرض التوضيحي يحدّد حجم الخط على العنصر <code>body</code>، فإنّ حجم خط العنصر\n<code>html</code> يبقى الحجم الأوّلي الذي يحدّده المتصفّح (ورقة أنماط وكيل المستخدم). يرث العنصران <code>article</code> و<code>p</code> حجم الخط\nالمعلَن للعنصر <code>body</code>، لأنّ الوراثة تنتقل إلى الأسفل فقط.</span>"
             },
             {
               "type": "code",
@@ -13092,8 +13092,8 @@
             },
             {
               "type": "paragraph",
-              "text": "Only the <p> has italic text, because it's the deepest nested element. Inheritance only flows downwards, not back up to parent elements.",
-              "html": "<p>Only the <code>&lt;p&gt;</code> has italic text, because it's the deepest nested element.\nInheritance only flows downwards, not back up to parent elements.</p>"
+              "text": "يظهر النص المائل في العنصر <p> فقط، لأنّه أعمق عنصر متداخل. تنتقل الوراثة إلى الأسفل فقط، ولا تعود إلى العناصر الأصلية.",
+              "html": "<p>يظهر النص المائل في العنصر <code>&lt;p&gt;</code> فقط، لأنّه أعمق عنصر متداخل.\nتنتقل الوراثة إلى الأسفل فقط، ولا تعود إلى العناصر الأصلية.</p>"
             },
             {
               "type": "embed",
@@ -13104,12 +13104,12 @@
         },
         {
           "id": "which_properties_are_inherited_by_default",
-          "title": "Which properties are inherited by default?",
+          "title": "ما الخصائص التي تُورَّث تلقائيًا؟",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Here is the entire list of properties that are inherited by default, taken from the W3 reference of all CSS properties:",
-              "html": "<p>Here is the entire list of properties that are inherited by default, taken from\nthe W3 reference of all CSS properties:</p>"
+              "text": "فيما يلي القائمة الكاملة للخصائص التي تُورَّث تلقائيًا، مأخوذة من مرجع W3 لجميع خصائص CSS:",
+              "html": "<p>فيما يلي القائمة الكاملة للخصائص التي تُورَّث تلقائيًا، مأخوذة من\nمرجع W3 لجميع خصائص CSS:</p>"
             },
             {
               "type": "list",
@@ -13118,19 +13118,19 @@
             },
             {
               "type": "paragraph",
-              "text": "Other CSS properties are not inherited by default.",
-              "html": "<p>Other CSS properties are not inherited by default.</p>"
+              "text": "لا تُورَّث خصائص CSS الأخرى تلقائيًا.",
+              "html": "<p>لا تُورَّث خصائص CSS الأخرى تلقائيًا.</p>"
             }
           ]
         },
         {
           "id": "how_inheritance_works",
-          "title": "How inheritance works",
+          "title": "كيف تعمل الوراثة",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Every HTML element has every CSS property defined by default with an initial value. An initial value is a property that's not inherited and shows up as a default if the cascade fails to calculate a value for that element.",
-              "html": "<p>Every HTML element has every CSS property defined by default with an initial value.\nAn initial value is a property that's not inherited and shows up as a default\nif the cascade fails to calculate a value for that element.</p>"
+              "text": "لكل عنصر HTML كل خاصية CSS معرَّفة تلقائيًا بقيمة أوّلية. القيمة الأوّلية هي قيمة لا تُورَّث، وتظهر كقيمة افتراضية إذا لم يتمكّن التسلسل من حساب قيمة لذلك العنصر.",
+              "html": "<p>لكل عنصر HTML كل خاصية CSS معرَّفة تلقائيًا بقيمة أوّلية.\nالقيمة الأوّلية هي قيمة لا تُورَّث، وتظهر كقيمة افتراضية\nإذا لم يتمكّن التسلسل من حساب قيمة لذلك العنصر.</p>"
             },
             {
               "type": "embed",
@@ -13139,13 +13139,13 @@
             },
             {
               "type": "paragraph",
-              "text": "Properties that can be inherited cascade downwards, and child elements get a computed value which represents its parent's value. This means that if a parent has font-weight set to bold, all child elements will be bold, unless:",
-              "html": "<p>Properties that can be inherited cascade downwards, and child elements get a\ncomputed value which represents its parent's value. This means that if a parent\nhas <code>font-weight</code> set to <code>bold</code>, all child elements will be bold, unless:</p>"
+              "text": "تنتقل الخصائص القابلة للوراثة إلى الأسفل، وتحصل العناصر الفرعية على قيمة محسوبة تمثّل قيمة العنصر الأصلي. هذا يعني أنّه إذا كانت قيمة font-weight للعنصر الأصلي هي bold، فستكون كل العناصر الفرعية غامقة، إلا إذا:",
+              "html": "<p>تنتقل الخصائص القابلة للوراثة إلى الأسفل، وتحصل العناصر الفرعية على قيمة محسوبة تمثّل قيمة العنصر الأصلي. هذا يعني أنّه إذا كانت قيمة\n<code>font-weight</code> للعنصر الأصلي هي <code>bold</code>، فستكون كل العناصر الفرعية غامقة، إلا إذا:</p>"
             },
             {
               "type": "list",
-              "text": "The child element has set a font-weight that's a different value. The user agent stylesheet defines a font-weight for that element.",
-              "html": "<ul>\n<li>The child element has set a <code>font-weight</code> that's a different value.</li>\n<li>The user agent stylesheet defines a <code>font-weight</code> for that element.</li>\n</ul>"
+              "text": "حدّد العنصر الفرعي قيمة font-weight مختلفة. عرّفت ورقة أنماط وكيل المستخدم قيمة font-weight لذلك العنصر.",
+              "html": "<ul>\n<li>حدّد العنصر الفرعي قيمة <code>font-weight</code> مختلفة.</li>\n<li>عرّفت ورقة أنماط وكيل المستخدم قيمة <code>font-weight</code> لذلك العنصر.</li>\n</ul>"
             },
             {
               "type": "embed",
@@ -13156,23 +13156,23 @@
         },
         {
           "id": "explicitly_inherit_and_control_inheritance",
-          "title": "Explicitly inherit and control inheritance",
+          "title": "الوراثة الصريحة والتحكّم في الوراثة",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Inheritance can affect elements in unexpected ways.",
-              "html": "<p>Inheritance can affect elements in unexpected ways.</p>"
+              "text": "قد تؤثّر الوراثة في العناصر بطرق غير متوقّعة.",
+              "html": "<p>قد تؤثّر الوراثة في العناصر بطرق غير متوقّعة.</p>"
             }
           ]
         },
         {
           "id": "the_inherit_keyword",
-          "title": "The inherit keyword",
+          "title": "الكلمة المفتاحية inherit",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "You can make any property inherit its parent's computed value with the inherit keyword. A useful way to use this keyword is to create exceptions.",
-              "html": "<p>You can make any property inherit its parent's computed value with the <code>inherit</code> keyword.\nA useful way to use this keyword is to create exceptions.</p>"
+              "text": "يمكنك جعل أي خاصية ترث القيمة المحسوبة لعنصرها الأصلي باستخدام الكلمة المفتاحية inherit. ومن الطرق المفيدة لاستخدامها إنشاء استثناءات.",
+              "html": "<p>يمكنك جعل أي خاصية ترث القيمة المحسوبة لعنصرها الأصلي باستخدام الكلمة المفتاحية <code>inherit</code>.\nومن الطرق المفيدة لاستخدامها إنشاء استثناءات.</p>"
             },
             {
               "type": "code",
@@ -13181,8 +13181,8 @@
             },
             {
               "type": "paragraph",
-              "text": "This CSS snippet sets all <strong> elements to have a font-weight of 900, instead of the default bold value, which would be the equivalent of font-weight: 700.",
-              "html": "<p>This CSS snippet sets all <code>&lt;strong&gt;</code> elements to have a <code>font-weight</code> of <code>900</code>,\ninstead of the default <code>bold</code> value, which would be the equivalent of\n<code>font-weight: 700</code>.</p>"
+              "text": "يضبط مقطع CSS هذا قيمة font-weight لكل عناصر <strong> على 900، بدلًا من القيمة الافتراضية bold التي تعادل font-weight: 700.",
+              "html": "<p>يضبط مقطع CSS هذا قيمة <code>font-weight</code> لكل عناصر <code>&lt;strong&gt;</code> على <code>900</code>،\nبدلًا من القيمة الافتراضية <code>bold</code> التي تعادل\n<code>font-weight: 700</code>.</p>"
             },
             {
               "type": "code",
@@ -13191,8 +13191,8 @@
             },
             {
               "type": "paragraph",
-              "text": "The .my-component class sets font-weight to 500 instead. To make the <strong> elements inside .my-component also font-weight: 500 add:",
-              "html": "<p>The <code>.my-component</code> class sets <code>font-weight</code> to <code>500</code> instead. To make the\n<code>&lt;strong&gt;</code> elements inside <code>.my-component</code> also <code>font-weight: 500</code> add:</p>"
+              "text": "يضبط الصنف .my-component قيمة font-weight على 500 بدلًا من ذلك. لجعل عناصر <strong> داخل .my-component بقيمة font-weight: 500 أيضًا، أضف:",
+              "html": "<p>يضبط الصنف <code>.my-component</code> قيمة <code>font-weight</code> على <code>500</code> بدلًا من ذلك. لجعل\nعناصر <code>&lt;strong&gt;</code> داخل <code>.my-component</code> بقيمة <code>font-weight: 500</code> أيضًا، أضف:</p>"
             },
             {
               "type": "code",
@@ -13206,29 +13206,29 @@
             },
             {
               "type": "paragraph",
-              "text": "Now, the <strong> elements inside .my-component have a font-weight of 500.",
-              "html": "<p>Now, the <code>&lt;strong&gt;</code> elements inside <code>.my-component</code> have a <code>font-weight</code> of <code>500</code>.</p>"
+              "text": "الآن، أصبحت قيمة font-weight لعناصر <strong> داخل .my-component هي 500.",
+              "html": "<p>الآن، أصبحت قيمة <code>font-weight</code> لعناصر <code>&lt;strong&gt;</code> داخل <code>.my-component</code> هي <code>500</code>.</p>"
             },
             {
               "type": "paragraph",
-              "text": "You could explicitly set this value, but if you use inherit and the CSS of .my-component changes in the future, you can guarantee that your <strong> element automatically stays up to date with it.",
-              "html": "<p>You could explicitly set this value, but if you use <code>inherit</code> and the CSS of\n<code>.my-component</code> changes in the future, you can guarantee that your <code>&lt;strong&gt;</code>\nelement automatically stays up to date with it.</p>"
+              "text": "يمكنك ضبط هذه القيمة صراحةً، لكن إذا استخدمت inherit وتغيّر كود CSS الخاص بـ .my-component مستقبلًا، فيمكنك التأكّد من أنّ عنصر <strong> يبقى محدَّثًا تلقائيًا معه.",
+              "html": "<p>يمكنك ضبط هذه القيمة صراحةً، لكن إذا استخدمت <code>inherit</code> وتغيّر كود CSS الخاص بـ\n<code>.my-component</code> مستقبلًا، فيمكنك التأكّد من أنّ عنصر <code>&lt;strong&gt;</code>\nيبقى محدَّثًا تلقائيًا معه.</p>"
             }
           ]
         },
         {
           "id": "the_initial_keyword",
-          "title": "The initial keyword",
+          "title": "الكلمة المفتاحية initial",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Inheritance can cause problems with your elements and initial provides you with a powerful reset option.",
-              "html": "<p>Inheritance can cause problems with your elements and <code>initial</code> provides you\nwith a powerful reset option.</p>"
+              "text": "قد تسبّب الوراثة مشاكل في عناصرك، وتمنحك initial خيار إعادة ضبط قويًا.",
+              "html": "<p>قد تسبّب الوراثة مشاكل في عناصرك، وتمنحك <code>initial</code>\nخيار إعادة ضبط قويًا.</p>"
             },
             {
               "type": "paragraph",
-              "text": "You learned earlier that every property has a default value in CSS. The initial keyword sets a property back to that initial, default value.",
-              "html": "<p>You learned earlier that every property has a default value in CSS.\nThe <code>initial</code> keyword sets a property back to that initial, default value.</p>"
+              "text": "تعلّمت سابقًا أنّ لكل خاصية في CSS قيمة افتراضية. تعيد الكلمة المفتاحية initial الخاصية إلى تلك القيمة الأوّلية الافتراضية.",
+              "html": "<p>تعلّمت سابقًا أنّ لكل خاصية في CSS قيمة افتراضية.\nتعيد الكلمة المفتاحية <code>initial</code> الخاصية إلى تلك القيمة الأوّلية الافتراضية.</p>"
             },
             {
               "type": "code",
@@ -13237,8 +13237,8 @@
             },
             {
               "type": "paragraph",
-              "text": "This snippet removes the bold weight from all <strong> elements inside an <aside> element and sets the weight to the initial value.",
-              "html": "<p>This snippet removes the bold weight from all <code>&lt;strong&gt;</code> elements inside an\n<code>&lt;aside&gt;</code> element and sets the weight to the initial value.</p>"
+              "text": "يزيل هذا المقطع الوزن الغامق من كل عناصر <strong> داخل عنصر <aside> ويضبط الوزن على القيمة الأوّلية.",
+              "html": "<p>يزيل هذا المقطع الوزن الغامق من كل عناصر <code>&lt;strong&gt;</code> داخل عنصر\n<code>&lt;aside&gt;</code> ويضبط الوزن على القيمة الأوّلية.</p>"
             },
             {
               "type": "embed",
@@ -13249,17 +13249,17 @@
         },
         {
           "id": "the_unset_keyword",
-          "title": "The unset keyword",
+          "title": "الكلمة المفتاحية unset",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "The unset property behaves differently if a property is inherited by default or not. If a property is inherited by default, the unset keyword is the same as inherit. If the property is not inherited by default, the unset keyword is equal to initial.",
-              "html": "<p>The <code>unset</code> property behaves differently if a property is inherited by default\nor not. If a property is inherited by default, the <code>unset</code> keyword is the same\nas <code>inherit</code>. If the property is not inherited by default, the <code>unset</code> keyword\nis equal to <code>initial</code>.</p>"
+              "text": "تتصرّف الخاصية unset بشكل مختلف بحسب ما إذا كانت الخاصية تُورَّث تلقائيًا أم لا. إذا كانت الخاصية تُورَّث تلقائيًا، فإنّ الكلمة المفتاحية unset تعادل inherit. وإذا كانت الخاصية لا تُورَّث تلقائيًا، فإنّ الكلمة المفتاحية unset تعادل initial.",
+              "html": "<p>تتصرّف الخاصية <code>unset</code> بشكل مختلف بحسب ما إذا كانت الخاصية تُورَّث تلقائيًا\nأم لا. إذا كانت الخاصية تُورَّث تلقائيًا، فإنّ الكلمة المفتاحية <code>unset</code> تعادل\n<code>inherit</code>. وإذا كانت الخاصية لا تُورَّث تلقائيًا، فإنّ الكلمة المفتاحية <code>unset</code>\nتعادل <code>initial</code>.</p>"
             },
             {
               "type": "paragraph",
-              "text": "Remembering which CSS properties are inherited by default can be hard, unset can be helpful in that context. For example, color is inherited by default, but margin isn't, so you can write this:",
-              "html": "<p>Remembering which CSS properties are inherited by default can be hard,\n<code>unset</code> can be helpful in that context.\nFor example, <code>color</code> is inherited by default,\nbut <code>margin</code> isn't, so you can write this:</p>"
+              "text": "قد يكون من الصعب تذكّر خصائص CSS التي تُورَّث تلقائيًا، ويمكن أن تفيدك unset في هذه الحالة. على سبيل المثال، color تُورَّث تلقائيًا، لكن margin لا تُورَّث، لذلك يمكنك كتابة ما يلي:",
+              "html": "<p>قد يكون من الصعب تذكّر خصائص CSS التي تُورَّث تلقائيًا،\nويمكن أن تفيدك <code>unset</code> في هذه الحالة.\nعلى سبيل المثال، <code>color</code> تُورَّث تلقائيًا،\nلكن <code>margin</code> لا تُورَّث، لذلك يمكنك كتابة ما يلي:</p>"
             },
             {
               "type": "code",
@@ -13273,13 +13273,13 @@
             },
             {
               "type": "paragraph",
-              "text": "Now, the margin is removed and color reverts back to being the inherited computed value.",
-              "html": "<p>Now, the <code>margin</code> is removed and <code>color</code> reverts back to being the inherited\ncomputed value.</p>"
+              "text": "الآن أُزيل margin، وعاد color إلى القيمة المحسوبة الموروثة.",
+              "html": "<p>الآن أُزيل <code>margin</code>، وعاد <code>color</code> إلى القيمة المحسوبة الموروثة.</p>"
             },
             {
               "type": "paragraph",
-              "text": "You can use the unset value with the all property, too. Going back to the previous example, what happens if the global p styles get an additional few properties? Only the rule that was set for margin and color applies.",
-              "html": "<p>You can use the <code>unset</code> value with the <code>all</code> property, too.\nGoing back to the previous example,\nwhat happens if the global <code>p</code> styles get an additional few properties?\nOnly the rule that was set for <code>margin</code> and <code>color</code> applies.</p>"
+              "text": "يمكنك استخدام القيمة unset مع الخاصية all أيضًا. بالعودة إلى المثال السابق، ماذا يحدث إذا أضفنا بعض الخصائص إلى أنماط p العامة؟ لا تُطبَّق إلا القاعدة المحدَّدة لـ margin وcolor.",
+              "html": "<p>يمكنك استخدام القيمة <code>unset</code> مع الخاصية <code>all</code> أيضًا.\nبالعودة إلى المثال السابق،\nماذا يحدث إذا أضفنا بعض الخصائص إلى أنماط <code>p</code> العامة؟\nلا تُطبَّق إلا القاعدة المحدَّدة لـ <code>margin</code> و<code>color</code>.</p>"
             },
             {
               "type": "code",
@@ -13293,8 +13293,8 @@
             },
             {
               "type": "paragraph",
-              "text": "If you change the aside p rule to all: unset instead, it doesn't matter what global styles are applied to p in the future, they will always be unset.",
-              "html": "<p>If you change the <code>aside p</code> rule to <code>all: unset</code> instead,\nit doesn't matter what global styles are applied to <code>p</code> in the future,\nthey will always be unset.</p>"
+              "text": "إذا غيّرت القاعدة aside p إلى all: unset بدلًا من ذلك، فلن يهمّ ما هي الأنماط العامة المطبَّقة على p مستقبلًا، لأنّها ستكون دائمًا غير معيَّنة.",
+              "html": "<p>إذا غيّرت القاعدة <code>aside p</code> إلى <code>all: unset</code> بدلًا من ذلك،\nفلن يهمّ ما هي الأنماط العامة المطبَّقة على <code>p</code> مستقبلًا،\nلأنّها ستكون دائمًا غير معيَّنة.</p>"
             },
             {
               "type": "code",
@@ -13310,12 +13310,12 @@
         },
         {
           "id": "the_revert_keyword",
-          "title": "The revert keyword",
+          "title": "الكلمة المفتاحية revert",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "As you learned in the lesson on the cascade, styles come from different origins: user agent base styles, user preference styles, and your authored styles. The revert keyword undoes styles that are set in the same origin that the revert keyword is used.",
-              "html": "<p>As you learned in the lesson on <a href=\"https://web.dev/learn/css/the-cascade\">the cascade</a>, styles\ncome from different origins: user agent base styles, user preference styles, and\nyour authored styles. The <code>revert</code> keyword undoes styles that are set in the\nsame origin that the <code>revert</code> keyword is used.</p>"
+              "text": "كما تعلّمت في الدرس عن التسلسل، تأتي الأنماط من مصادر مختلفة: الأنماط الأساسية لوكيل المستخدم، وأنماط تفضيلات المستخدم، و الأنماط التي تكتبها أنت. تلغي الكلمة المفتاحية revert الأنماط المعيَّنة في المصدر نفسه الذي تُستخدم فيه الكلمة المفتاحية revert.",
+              "html": "<p>كما تعلّمت في الدرس عن <a href=\"https://web.dev/learn/css/the-cascade\">التسلسل</a>، تأتي الأنماط\nمن مصادر مختلفة: الأنماط الأساسية لوكيل المستخدم، وأنماط تفضيلات المستخدم، و\nالأنماط التي تكتبها أنت. تلغي الكلمة المفتاحية <code>revert</code> الأنماط المعيَّنة في\nالمصدر نفسه الذي تُستخدم فيه الكلمة المفتاحية <code>revert</code>.</p>"
             },
             {
               "type": "embed",
@@ -13324,8 +13324,8 @@
             },
             {
               "type": "paragraph",
-              "text": "This is useful when you've set a style, but don't want it to apply in some instances. While inherit, initial, and unset specify how to compute a style's value, revert only specifies that other styles you wrote don't apply.",
-              "html": "<p>This is useful when you've set a style, but don't want it to apply in some\ninstances. While <code>inherit</code>, <code>initial</code>, and <code>unset</code> specify how to compute a\nstyle's value, <code>revert</code> only specifies that other styles you wrote don't apply.</p>"
+              "text": "هذا مفيد عندما تكون قد ضبطت نمطًا، لكنّك لا تريد تطبيقه في بعض الحالات. بينما تحدّد inherit وinitial وunset كيفية حساب قيمة النمط، فإنّ revert تحدّد فقط أنّ الأنماط الأخرى التي كتبتها لا تُطبَّق.",
+              "html": "<p>هذا مفيد عندما تكون قد ضبطت نمطًا، لكنّك لا تريد تطبيقه في بعض\nالحالات. بينما تحدّد <code>inherit</code> و<code>initial</code> و<code>unset</code> كيفية حساب\nقيمة النمط، فإنّ <code>revert</code> تحدّد فقط أنّ الأنماط الأخرى التي كتبتها لا تُطبَّق.</p>"
             },
             {
               "type": "code",
@@ -13334,8 +13334,8 @@
             },
             {
               "type": "paragraph",
-              "text": "This snippet gives <p> elements a padding, but when the <p> element is inside an <aside>, it doesn't specify a padding at all. Instead, it reverts to a user preference style (if one is set) or the user agent base styles.",
-              "html": "<p>This snippet gives <code>&lt;p&gt;</code> elements a padding, but when the <code>&lt;p&gt;</code> element is\ninside an <code>&lt;aside&gt;</code>, it doesn't specify a <code>padding</code> at all. Instead, it reverts\nto a user preference style (if one is set) or the user agent base styles.</p>"
+              "text": "يمنح هذا المقطع عناصر <p> حشوة، لكن عندما يكون العنصر <p> داخل <aside>، فإنّه لا يحدّد padding على الإطلاق. بل يعود إلى نمط تفضيلات المستخدم (إن وُجد) أو الأنماط الأساسية لوكيل المستخدم.",
+              "html": "<p>يمنح هذا المقطع عناصر <code>&lt;p&gt;</code> حشوة، لكن عندما يكون العنصر <code>&lt;p&gt;</code>\nداخل <code>&lt;aside&gt;</code>، فإنّه لا يحدّد <code>padding</code> على الإطلاق. بل يعود\nإلى نمط تفضيلات المستخدم (إن وُجد) أو الأنماط الأساسية لوكيل المستخدم.</p>"
             },
             {
               "type": "embed",
@@ -13346,12 +13346,12 @@
         },
         {
           "id": "the_revert-layer_keyword",
-          "title": "The revert-layer keyword",
+          "title": "الكلمة المفتاحية revert-layer",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Cascade layers provide a useful way to organize and prioritize your styles, within the author origin of the cascade. The revert-layer keyword is similar to revert. While revert specifies that none of your author styles should be applied to a property, revert-layer only hides the styles for the current layer.",
-              "html": "<p>Cascade layers provide a useful way to organize and prioritize your styles,\nwithin the author origin of the cascade. The <code>revert-layer</code> keyword is similar\nto <code>revert</code>. While <code>revert</code> specifies that none of your author styles should\nbe applied to a property, <code>revert-layer</code> only hides the styles for the current\nlayer.</p>"
+              "text": "توفّر طبقات التسلسل طريقة مفيدة لتنظيم أنماطك وتحديد أولوياتها، ضمن مصدر المؤلّف في التسلسل. الكلمة المفتاحية revert-layer مشابهة لـ revert. فبينما تحدّد revert أنّ أيًّا من أنماط المؤلّف لا يجب أن يُطبَّق على خاصية، لا تُخفي revert-layer إلا أنماط الطبقة الحالية.",
+              "html": "<p>توفّر طبقات التسلسل طريقة مفيدة لتنظيم أنماطك وتحديد أولوياتها،\nضمن مصدر المؤلّف في التسلسل. الكلمة المفتاحية <code>revert-layer</code> مشابهة\nلـ <code>revert</code>. فبينما تحدّد <code>revert</code> أنّ أيًّا من أنماط المؤلّف لا يجب أن يُطبَّق على خاصية،\nلا تُخفي <code>revert-layer</code> إلا أنماط الطبقة\nالحالية.</p>"
             },
             {
               "type": "embed",
@@ -13360,8 +13360,8 @@
             },
             {
               "type": "paragraph",
-              "text": "If you use a third-party library, a useful pattern is to import the library into a layer, and add any overrides into a higher priority layer. You can remove an override using revert-layer, and your site will use the library's defaults instead.",
-              "html": "<p>If you use a third-party library, a useful pattern is to import the library\ninto a layer, and add any overrides into a higher priority layer. You can\nremove an override using <code>revert-layer</code>, and your site will use the library's\ndefaults instead.</p>"
+              "text": "إذا كنت تستخدم مكتبة تابعة لجهة خارجية، فمن الأنماط المفيدة استيراد المكتبة داخل طبقة، وإضافة أي تجاوزات في طبقة ذات أولوية أعلى. يمكنك إزالة تجاوز باستخدام revert-layer، وسيستخدم موقعك القيم الافتراضية للمكتبة بدلًا من ذلك.",
+              "html": "<p>إذا كنت تستخدم مكتبة تابعة لجهة خارجية، فمن الأنماط المفيدة استيراد المكتبة\nداخل طبقة، وإضافة أي تجاوزات في طبقة ذات أولوية أعلى. يمكنك\nإزالة تجاوز باستخدام <code>revert-layer</code>، وسيستخدم موقعك القيم\nالافتراضية للمكتبة بدلًا من ذلك.</p>"
             },
             {
               "type": "embed",
@@ -13370,30 +13370,30 @@
             },
             {
               "type": "paragraph",
-              "text": "If no other layers specify a value for the property, the property will behave like revert, and use a value from an earlier origin.",
-              "html": "<p>If no other layers specify a value for the property, the property will behave\nlike <code>revert</code>, and use a value from an earlier origin.</p>"
+              "text": "إذا لم تحدّد أي طبقات أخرى قيمة للخاصية، فستتصرّف الخاصية مثل revert، وتستخدم قيمة من مصدر أسبق.",
+              "html": "<p>إذا لم تحدّد أي طبقات أخرى قيمة للخاصية، فستتصرّف الخاصية\nمثل <code>revert</code>، وتستخدم قيمة من مصدر أسبق.</p>"
             }
           ]
         },
         {
           "id": "check_your_understanding",
-          "title": "Check your understanding",
+          "title": "التحقّق من فهمك",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Test your knowledge of inheritance",
-              "html": "<p>Test your knowledge of inheritance</p>"
+              "text": "اختبِر معلوماتك حول الوراثة",
+              "html": "<p>اختبِر معلوماتك حول الوراثة</p>"
             }
           ]
         },
         {
           "id": "resources",
-          "title": "Resources",
+          "title": "الموارد",
           "blocks": [
             {
               "type": "list",
-              "text": "MDN reference on computed values An article on how inheritance can be useful in modular front-ends",
-              "html": "<ul>\n<li><a href=\"https://developer.mozilla.org/docs/Web/CSS/computed_value\">MDN reference on computed values</a></li>\n<li><a href=\"https://www.smashingmagazine.com/2016/11/css-inheritance-cascade-global-scope-new-old-worst-best-friends/\">An article on how inheritance can be useful in modular front-ends</a></li>\n</ul>"
+              "text": "مرجع MDN حول القيم المحسوبة مقالة حول كيفية الاستفادة من الوراثة في واجهات المستخدم المعيارية",
+              "html": "<ul>\n<li><a href=\"https://developer.mozilla.org/docs/Web/CSS/computed_value\">مرجع MDN حول القيم المحسوبة</a></li>\n<li><a href=\"https://www.smashingmagazine.com/2016/11/css-inheritance-cascade-global-scope-new-old-worst-best-friends/\">مقالة حول كيفية الاستفادة من الوراثة في واجهات المستخدم المعيارية</a></li>\n</ul>"
             }
           ]
         }
@@ -13404,7 +13404,7 @@
           "lessonId": "css/inheritance",
           "sectionId": "check_your_understanding",
           "type": "multiple-select",
-          "prompt": "Which of the following properties are inherited by default?",
+          "prompt": "أي من الخصائص التالية تُورَّث تلقائيًا؟",
           "options": [
             "animation",
             "font-size",
@@ -13418,9 +13418,9 @@
             "3",
             "4"
           ],
-          "explanation": "animation: Animations don't pass down to children.\nfont-size: 🎉\ncolor: 🎉\ntext-align: 🎉\nline-height: 🎉",
+          "explanation": "animation: لا تنتقل الرسوم المتحركة إلى العناصر الفرعية.\nfont-size: 🎉\ncolor: 🎉\ntext-align: 🎉\nline-height: 🎉",
           "hints": [
-            "Revisit the source section before trying again."
+            "راجع هذا الجزء من الدرس قبل المحاولة مرة أخرى."
           ],
           "difficulty": 1,
           "origin": "source",
@@ -13432,7 +13432,7 @@
           "lessonId": "css/inheritance",
           "sectionId": "check_your_understanding",
           "type": "multiple-choice",
-          "prompt": "Which value behaves like inherit unless there is nothing to inherit and\nthen behaves like initial?",
+          "prompt": "ما القيمة التي تتصرّف مثل inherit، إلا إذا لم يكن هناك ما يمكن وراثته، فتتصرّف حينها مثل initial؟",
           "options": [
             "reset",
             "unset",
@@ -13441,9 +13441,9 @@
           "answer": [
             "1"
           ],
-          "explanation": "reset: not a valid value, try again!\nunset: 🎉\nsuperset: not a valid value, try again!",
+          "explanation": "reset: قيمة غير صالحة، حاول مرة أخرى!\nunset: 🎉\nsuperset: قيمة غير صالحة، حاول مرة أخرى!",
           "hints": [
-            "Revisit the source section before trying again."
+            "راجع هذا الجزء من الدرس قبل المحاولة مرة أخرى."
           ],
           "difficulty": 1,
           "origin": "source",
@@ -13455,14 +13455,14 @@
           "lessonId": "css/inheritance",
           "sectionId": "the-css-podcast---005:-inheritance",
           "type": "fill-blank",
-          "prompt": "Complete this statement from the lesson (use the exact term):\nYou then add a link element to an article of content, with a _____ value of .my-button. However there's an issue, the text is not the color that you expected it to be. How did this happen?",
+          "prompt": "أكمل العبارة التالية من الدرس باستخدام المصطلح نفسه:\nثم تضيف عنصر رابط إلى مقالة، مع قيمة _____ هي .my-button. لكن هناك مشكلة: لون النص ليس اللون الذي توقّعته. كيف حدث ذلك؟",
           "options": [],
           "answer": [
             "class"
           ],
-          "explanation": "You then add a link element to an article of content, with a class value of .my-button. However there's an issue, the text is not the color that you expected it to be. How did this happen?",
+          "explanation": "ثم تضيف عنصر رابط إلى مقالة، مع قيمة class هي .my-button. لكن هناك مشكلة: لون النص ليس اللون الذي توقّعته. كيف حدث ذلك؟",
           "hints": [
-            "Look for the term in this section."
+            "ابحث عن المصطلح في هذا الجزء من الدرس."
           ],
           "difficulty": 1,
           "origin": "generated",
@@ -13474,14 +13474,14 @@
           "lessonId": "css/inheritance",
           "sectionId": "how_inheritance_works",
           "type": "fill-blank",
-          "prompt": "Complete this statement from the lesson (use the exact term):\nProperties that can be inherited cascade downwards, and child elements get a computed value which represents its parent's value. This means that if a parent has _____ set to bold, all child elements will be bold, unless:",
+          "prompt": "أكمل العبارة التالية من الدرس باستخدام المصطلح نفسه:\nتنتقل الخصائص القابلة للوراثة إلى الأسفل، وتحصل العناصر الفرعية على قيمة محسوبة تمثّل قيمة العنصر الأصلي. هذا يعني أنّه إذا كانت قيمة _____ للعنصر الأصلي هي bold، فستكون كل العناصر الفرعية غامقة، إلا إذا:",
           "options": [],
           "answer": [
             "font-weight"
           ],
-          "explanation": "Properties that can be inherited cascade downwards, and child elements get a computed value which represents its parent's value. This means that if a parent has font-weight set to bold, all child elements will be bold, unless:",
+          "explanation": "تنتقل الخصائص القابلة للوراثة إلى الأسفل، وتحصل العناصر الفرعية على قيمة محسوبة تمثّل قيمة العنصر الأصلي. هذا يعني أنّه إذا كانت قيمة font-weight للعنصر الأصلي هي bold، فستكون كل العناصر الفرعية غامقة، إلا إذا:",
           "hints": [
-            "Look for the term in this section."
+            "ابحث عن المصطلح في هذا الجزء من الدرس."
           ],
           "difficulty": 1,
           "origin": "generated",
@@ -13493,14 +13493,14 @@
           "lessonId": "css/inheritance",
           "sectionId": "the_inherit_keyword",
           "type": "fill-blank",
-          "prompt": "Complete this statement from the lesson (use the exact term):\nNow, the <strong> elements inside .my-component have a _____ of 500.",
+          "prompt": "أكمل العبارة التالية من الدرس باستخدام المصطلح نفسه:\nيضبط مقطع CSS هذا قيمة _____ لكل عناصر <strong> على 900، بدلًا من القيمة الافتراضية bold التي تعادل font-weight: 700.",
           "options": [],
           "answer": [
             "font-weight"
           ],
-          "explanation": "Now, the <strong> elements inside .my-component have a font-weight of 500.",
+          "explanation": "يضبط مقطع CSS هذا قيمة font-weight لكل عناصر <strong> على 900، بدلًا من القيمة الافتراضية bold التي تعادل font-weight: 700.",
           "hints": [
-            "Look for the term in this section."
+            "ابحث عن المصطلح في هذا الجزء من الدرس."
           ],
           "difficulty": 1,
           "origin": "generated",
@@ -13515,7 +13515,7 @@
       "parserVersion": "1.0.0",
       "contentVersion": 1,
       "status": "published",
-      "language": "en"
+      "language": "ar"
     },
     {
       "url": "https://web.dev/learn/css/color",
@@ -14873,8 +14873,8 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "تمتاز خدمة مقارنة الأسعار (CSS) الحديثة بأدوات تنسيق قوية للغاية. لدينا أنظمة مخصصة للتخطيط وسوف نلقي نظرة رفيعة المستوى على ما لدينا تحت تصرفنا، قبل الخوض في مزيد من التفاصيل حول Flexbox وGrid في الوحدات التالية.",
-              "html": "<p>تمتاز خدمة مقارنة الأسعار (CSS) الحديثة بأدوات تنسيق قوية للغاية.\nلدينا أنظمة مخصصة للتخطيط وسوف نلقي نظرة رفيعة المستوى على ما لدينا تحت تصرفنا،\nقبل الخوض في مزيد من التفاصيل حول Flexbox وGrid في الوحدات التالية.</p>"
+              "text": "تمتاز CSS الحديثة بأدوات تنسيق قوية للغاية. لدينا أنظمة مخصصة للتخطيط وسوف نلقي نظرة رفيعة المستوى على ما لدينا تحت تصرفنا، قبل الخوض في مزيد من التفاصيل حول Flexbox وGrid في الوحدات التالية.",
+              "html": "<p>تمتاز CSS الحديثة بأدوات تنسيق قوية للغاية.\nلدينا أنظمة مخصصة للتخطيط وسوف نلقي نظرة رفيعة المستوى على ما لدينا تحت تصرفنا،\nقبل الخوض في مزيد من التفاصيل حول Flexbox وGrid في الوحدات التالية.</p>"
             }
           ]
         },
@@ -17646,7 +17646,7 @@
       "position": 12,
       "courseId": "css",
       "language": "ar",
-      "description": "ترتبط الخصائص والقيم المنطقية للتدفق بتدفق النص، بدلاً من الشكل المادي للشاشة. تعرَّف على كيفية الاستفادة من هذه الطريقة الجديدة في التعامل مع خدمة مقارنة الأسعار (CSS).",
+      "description": "ترتبط الخصائص والقيم المنطقية للتدفق بتدفق النص، بدلاً من الشكل المادي للشاشة. تعرَّف على كيفية الاستفادة من هذه الطريقة الجديدة في التعامل مع CSS.",
       "sections": [
         {
           "id": "introduction",
@@ -18067,7 +18067,7 @@
           "answer": [
             "3"
           ],
-          "explanation": "بداية مضمّنة: وهذا من شأنه وضع تسطير على يسار الكلمة باللغة الإنجليزية.\nنهاية مضمّنة: وهذا من شأنه وضع تسطير على يمين الكلمة باللغة الإنجليزية.\nبداية حظر: وهذا من شأنه وضع تسطير أعلى الكلمة باللغة الإنجليزية.\nنهاية الحظر: يسعدنا أن تعرض لك خدمة مقارنة الأسعار (CSS) هذا الموضع.",
+          "explanation": "بداية مضمّنة: وهذا من شأنه وضع تسطير على يسار الكلمة باللغة الإنجليزية.\nنهاية مضمّنة: وهذا من شأنه وضع تسطير على يمين الكلمة باللغة الإنجليزية.\nبداية حظر: وهذا من شأنه وضع تسطير أعلى الكلمة باللغة الإنجليزية.\nنهاية الحظر: يسعدنا أن تعرض لك CSS هذا الموضع.",
           "hints": [
             "راجع هذا الجزء من الدرس قبل المحاولة مرة أخرى."
           ],
@@ -22238,8 +22238,8 @@
             },
             {
               "type": "paragraph",
-              "text": "أضف خدمة مقارنة الأسعار (CSS) التالية إلى .my-element، ولن يتوفّر العنصر .child خلفه.",
-              "html": "<p>أضف خدمة مقارنة الأسعار (CSS) التالية إلى <code>.my-element</code>،\nولن يتوفّر العنصر <code>.child</code> خلفه.</p>"
+              "text": "أضف CSS التالية إلى .my-element، ولن يتوفّر العنصر .child خلفه.",
+              "html": "<p>أضف CSS التالية إلى <code>.my-element</code>،\nولن يتوفّر العنصر <code>.child</code> خلفه.</p>"
             },
             {
               "type": "code",
@@ -33489,7 +33489,7 @@
     },
     {
       "url": "https://web.dev/learn/css/quiz",
-      "title": "اختبار معلومات عن خدمة مقارنة الأسعار (CSS)",
+      "title": "اختبار معلومات عن CSS",
       "id": "css/quiz",
       "position": 39,
       "courseId": "css",
@@ -33502,7 +33502,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "اختبار معلومات عن خدمة مقارنة الأسعار (CSS)"
+              "text": "اختبار معلومات عن CSS"
             },
             {
               "type": "paragraph",
@@ -42621,7 +42621,7 @@
         },
         {
           "id": "css_demos",
-          "title": "العروض التوضيحية لخدمة مقارنة الأسعار (CSS)",
+          "title": "العروض التوضيحية لـ CSS",
           "blocks": [
             {
               "type": "embed",
@@ -89192,7 +89192,7 @@
     },
     {
       "url": "https://web.dev/learn/ai/client-side",
-      "title": "The client-side AI stack",
+      "title": "حزمة الذكاء الاصطناعي من جهة العميل",
       "id": "ai/client-side",
       "position": 7,
       "courseId": "ai",
@@ -89200,17 +89200,17 @@
       "sections": [
         {
           "id": "introduction",
-          "title": "Introduction",
+          "title": "مقدمة",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "You have two options for client-side AI. You can use built-in AI capabilities that ship in a browser or run custom models with client-side libraries. Both approaches help you deliver AI features without a server, but they differ significantly in scope, flexibility, and operational complexity.",
-              "html": "<p>You have two options for client-side AI. You can use built-in AI capabilities\nthat ship in a browser or run custom models with client-side libraries. Both\napproaches help you deliver AI features without a server, but they differ\nsignificantly in scope, flexibility, and operational complexity.</p>"
+              "text": "أمامك خياران للذكاء الاصطناعي من جهة العميل. يمكنك استخدام إمكانات الذكاء الاصطناعي المضمَّنة التي تأتي مع المتصفّح، أو تشغيل نماذج مخصّصة باستخدام مكتبات من جهة العميل. يساعدك كلا الأسلوبين على تقديم ميزات الذكاء الاصطناعي بدون خادم، لكنّهما يختلفان بشكل كبير في النطاق والمرونة وتعقيد التشغيل.",
+              "html": "<p>أمامك خياران للذكاء الاصطناعي من جهة العميل. يمكنك استخدام إمكانات الذكاء الاصطناعي المضمَّنة\nالتي تأتي مع المتصفّح، أو تشغيل نماذج مخصّصة باستخدام مكتبات من جهة العميل. يساعدك كلا\nالأسلوبين على تقديم ميزات الذكاء الاصطناعي بدون خادم، لكنّهما يختلفان\nبشكل كبير في النطاق والمرونة وتعقيد التشغيل.</p>"
             },
             {
               "type": "paragraph",
-              "text": "This module helps you choose between these approaches by explaining how they work, what trade-offs to expect, and how to handle application-specific constraints.",
-              "html": "<p>This module helps you choose between these approaches by explaining how they\nwork, what trade-offs to expect, and how to handle application-specific\nconstraints.</p>"
+              "text": "تساعدك هذه الوحدة على الاختيار بين هذين الأسلوبين من خلال شرح كيفية عملهما، والمقايضات المتوقّعة، وكيفية التعامل مع القيود الخاصة بتطبيقك.",
+              "html": "<p>تساعدك هذه الوحدة على الاختيار بين هذين الأسلوبين من خلال شرح كيفية عملهما،\nوالمقايضات المتوقّعة، وكيفية التعامل مع القيود الخاصة\nبتطبيقك.</p>"
             },
             {
               "type": "image",
@@ -89220,64 +89220,65 @@
             },
             {
               "type": "paragraph",
-              "text": "Figure 1: With client-side AI, your web application integrates built-in AI APIs or libraries. These rely on models that are run on the user's hardware."
+              "text": "الشكل 1: مع الذكاء الاصطناعي من جهة العميل، يدمج تطبيق الويب واجهات برمجة تطبيقات أو مكتبات ذكاء اصطناعي مضمَّنة. تعتمد هذه على نماذج تعمل على أجهزة المستخدم.",
+              "html": "الشكل 1: مع الذكاء الاصطناعي من جهة العميل، يدمج تطبيق الويب واجهات برمجة تطبيقات أو مكتبات ذكاء اصطناعي مضمَّنة. تعتمد هذه على نماذج تعمل على أجهزة المستخدم."
             }
           ]
         },
         {
           "id": "built-in_ai",
-          "title": "Built-in AI",
+          "title": "الذكاء الاصطناعي المضمَّن",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "A growing number of browsers now ship with compact, preloaded AI models that you can call directly from JavaScript. For example, Google Chrome bundles a Google foundation model, while Microsoft Edge exposes a Microsoft foundation model. The browsers expose high-level APIs so developers can access these models. Chrome offers several task-based APIs, at varying stages of development, including APIs that support summarization, proofreading, and translation.",
-              "html": "<p>A growing number of browsers now ship with compact, preloaded AI models that you can call directly from JavaScript. For example, <a href=\"https://developer.chrome.com/docs/ai\">Google Chrome bundles a Google foundation model</a>, while <a href=\"https://learn.microsoft.com/microsoft-edge/web-platform/prompt-api\">Microsoft Edge exposes a Microsoft foundation model</a>. The browsers expose high-level APIs so developers can access these models. Chrome offers <a href=\"https://developer.chrome.com/docs/ai/built-in-apis\">several task-based APIs</a>, at varying stages of development, including APIs that support summarization, proofreading, and translation.</p>"
+              "text": "تأتي أعداد متزايدة من المتصفّحات الآن مع نماذج ذكاء اصطناعي مدمجة وصغيرة ومحمَّلة مسبقًا، ويمكنك استدعاؤها مباشرةً من JavaScript. على سبيل المثال، يضمّ Google Chrome نموذجًا أساسيًا من Google، بينما يتيح Microsoft Edge نموذجًا أساسيًا من Microsoft. تتيح المتصفّحات واجهات برمجة تطبيقات عالية المستوى ليتمكّن المطوّرون من الوصول إلى هذه النماذج. يقدّم Chrome عدة واجهات برمجة تطبيقات قائمة على المهام، في مراحل تطوير متفاوتة، بما في ذلك واجهات تدعم التلخيص والتدقيق اللغوي والترجمة.",
+              "html": "<p>تأتي أعداد متزايدة من المتصفّحات الآن مع نماذج ذكاء اصطناعي مدمجة وصغيرة ومحمَّلة مسبقًا، ويمكنك استدعاؤها مباشرةً من JavaScript. على سبيل المثال، <a href=\"https://developer.chrome.com/docs/ai\">يضمّ Google Chrome نموذجًا أساسيًا من Google</a>، بينما <a href=\"https://learn.microsoft.com/microsoft-edge/web-platform/prompt-api\">يتيح Microsoft Edge نموذجًا أساسيًا من Microsoft</a>. تتيح المتصفّحات واجهات برمجة تطبيقات عالية المستوى ليتمكّن المطوّرون من الوصول إلى هذه النماذج. يقدّم Chrome <a href=\"https://developer.chrome.com/docs/ai/built-in-apis\">عدة واجهات برمجة تطبيقات قائمة على المهام</a>، في مراحل تطوير متفاوتة، بما في ذلك واجهات تدعم التلخيص والتدقيق اللغوي والترجمة.</p>"
             },
             {
               "type": "paragraph",
-              "text": "From a developer's perspective, built-in models behave like any other browser capability: you call an API, receive a result, and continue building your interface. You don't need to load models, configure runtimes, or maintain an inference pipeline. Built-in AI can dramatically reduce the cost of a feature, because you don't need to pay for each API call. You can prototype, iterate, and discard ideas quickly, focusing on user experience and product behavior instead of infrastructure.",
-              "html": "<p>From a developer's perspective, built-in models behave like any other browser capability: you call an API, receive a result, and continue building your interface. You don't need to load models, configure runtimes, or maintain an inference pipeline. Built-in AI can dramatically reduce the cost of a feature, because you don't need to pay for each API call. You can prototype, iterate, and discard ideas quickly, focusing on user experience and product behavior instead of infrastructure.</p>"
+              "text": "من منظور المطوّر، تتصرّف النماذج المضمَّنة مثل أي إمكانية أخرى في المتصفّح: تستدعي واجهة برمجة تطبيقات، وتتلقّى نتيجة، وتواصل بناء واجهتك. لا تحتاج إلى تحميل النماذج أو ضبط بيئات التشغيل أو صيانة مسار استدلال. يمكن أن يقلّل الذكاء الاصطناعي المضمَّن تكلفة الميزة بشكل كبير، لأنّك لا تدفع مقابل كل استدعاء لواجهة برمجة التطبيقات. يمكنك إنشاء نماذج أولية وتكرارها والتخلّي عن الأفكار بسرعة، مع التركيز على تجربة المستخدم وسلوك المنتج بدلًا من البنية الأساسية.",
+              "html": "<p>من منظور المطوّر، تتصرّف النماذج المضمَّنة مثل أي إمكانية أخرى في المتصفّح: تستدعي واجهة برمجة تطبيقات، وتتلقّى نتيجة، وتواصل بناء واجهتك. لا تحتاج إلى تحميل النماذج أو ضبط بيئات التشغيل أو صيانة مسار استدلال. يمكن أن يقلّل الذكاء الاصطناعي المضمَّن تكلفة الميزة بشكل كبير، لأنّك لا تدفع مقابل كل استدعاء لواجهة برمجة التطبيقات. يمكنك إنشاء نماذج أولية وتكرارها والتخلّي عن الأفكار بسرعة، مع التركيز على تجربة المستخدم وسلوك المنتج بدلًا من البنية الأساسية.</p>"
             },
             {
               "type": "paragraph",
-              "text": "Built-in AI trades flexibility for simplicity. Here are some limitations you should plan for:",
-              "html": "<p>Built-in AI trades flexibility for simplicity. Here are some limitations you\nshould plan for:</p>"
+              "text": "يقايض الذكاء الاصطناعي المضمَّن المرونة بالبساطة. فيما يلي بعض القيود التي ينبغي أن تخطّط لها:",
+              "html": "<p>يقايض الذكاء الاصطناعي المضمَّن المرونة بالبساطة. فيما يلي بعض القيود\nالتي ينبغي أن تخطّط لها:</p>"
             },
             {
               "type": "list",
-              "text": "Constrained output behavior: Models are intentionally small and bounded in capability; they are less suitable for complex reasoning, long contexts, or open-ended conversation. User-side download and storage cost: Before the AI features become available, the user's browser must download and cache the model. This requires bandwidth, time, and local disk space, which may impede the first run. Browser-specific availability: Capabilities might differ across browsers (such as Chrome and Edge). There is no guarantee of uniform support, so you must implement server-side fallbacks for environments without support. No persistence guarantees: Models hosted on devices can be removed by the operating system or browser at any time. Your application should be built to handle temporary gaps in model availability.",
-              "html": "<ul>\n<li><strong>Constrained output behavior</strong>: Models are intentionally small and bounded in\ncapability; they are less suitable for complex reasoning, long contexts, or\nopen-ended conversation.</li>\n<li><strong>User-side download and storage cost</strong>: Before the AI features become\navailable, the user's browser must download and cache the model. This requires\nbandwidth, time, and local disk space, which may impede the first run.</li>\n<li><strong>Browser-specific availability</strong>: Capabilities might differ across browsers (such\nas Chrome and Edge). There is no guarantee of\nuniform support, so you must implement server-side fallbacks for environments\nwithout support.</li>\n<li><strong>No persistence guarantees</strong>: Models hosted on devices can be removed by the\noperating system or browser at any time. Your application should be built to\nhandle temporary gaps in model availability.</li>\n</ul>"
+              "text": "سلوك إخراج محدود: النماذج صغيرة ومحدودة عن قصد من حيث الإمكانات؛ ولذلك فهي أقل ملاءمة للاستدلال المعقّد أو السياقات الطويلة أو المحادثات المفتوحة. تكلفة التنزيل والتخزين على جهة المستخدم: قبل أن تصبح ميزات الذكاء الاصطناعي متاحة، يجب أن ينزّل متصفّح المستخدم النموذج ويخزّنه مؤقتًا. يتطلّب ذلك نطاقًا تردّديًا ووقتًا ومساحة على القرص المحلي، وقد يعيق التشغيل الأول. التوفّر الخاص بكل متصفّح: قد تختلف الإمكانات بين المتصفّحات (مثل Chrome وEdge). ولا يوجد ضمان لدعم موحّد، لذلك يجب أن تنفّذ بدائل احتياطية من جهة الخادم للبيئات التي لا تدعمها. عدم ضمان الاستمرارية: يمكن لنظام التشغيل أو المتصفّح إزالة النماذج المستضافة على الأجهزة في أي وقت. ينبغي أن يُبنى تطبيقك للتعامل مع فجوات مؤقتة في توفّر النموذج.",
+              "html": "<ul>\n<li><strong>سلوك إخراج محدود</strong>: النماذج صغيرة ومحدودة عن قصد من حيث\nالإمكانات؛ ولذلك فهي أقل ملاءمة للاستدلال المعقّد أو السياقات الطويلة أو\nالمحادثات المفتوحة.</li>\n<li><strong>تكلفة التنزيل والتخزين على جهة المستخدم</strong>: قبل أن تصبح ميزات الذكاء الاصطناعي\nمتاحة، يجب أن ينزّل متصفّح المستخدم النموذج ويخزّنه مؤقتًا. يتطلّب ذلك\nنطاقًا تردّديًا ووقتًا ومساحة على القرص المحلي، وقد يعيق التشغيل الأول.</li>\n<li><strong>التوفّر الخاص بكل متصفّح</strong>: قد تختلف الإمكانات بين المتصفّحات (مثل\nChrome وEdge). ولا يوجد ضمان لدعم\nموحّد، لذلك يجب أن تنفّذ بدائل احتياطية من جهة الخادم للبيئات\nالتي لا تدعمها.</li>\n<li><strong>عدم ضمان الاستمرارية</strong>: يمكن لنظام التشغيل أو المتصفّح إزالة النماذج المستضافة على الأجهزة\nفي أي وقت. ينبغي أن يُبنى تطبيقك للتعامل\nمع فجوات مؤقتة في توفّر النموذج.</li>\n</ul>"
             },
             {
               "type": "paragraph",
-              "text": "As you may remember from Choose a platform, built-in AI is best for smaller, task-specific features. If your application requires retrieval (RAG), agents, structured outputs, or custom workflows, you need a client-side runtime or server inference.",
-              "html": "<p>As you may remember from <a href=\"https://web.dev/learn/ai/platform\">Choose a platform</a>, built-in AI is\nbest for smaller, task-specific features. If your application requires retrieval\n(RAG), agents, structured outputs, or custom workflows, you need a client-side\nruntime or server inference.</p>"
+              "text": "وكما قد تتذكّر من اختيار منصة، فإنّ الذكاء الاصطناعي المضمَّن هو الأنسب للميزات الأصغر والمخصّصة لمهام محدّدة. إذا كان تطبيقك يتطلّب الاسترجاع (RAG) أو وكلاء أو مخرجات منظَّمة أو مسارات عمل مخصّصة، فستحتاج إلى بيئة تشغيل من جهة العميل أو استدلال على الخادم.",
+              "html": "<p>وكما قد تتذكّر من <a href=\"https://web.dev/learn/ai/platform\">اختيار منصة</a>، فإنّ الذكاء الاصطناعي المضمَّن\nهو الأنسب للميزات الأصغر والمخصّصة لمهام محدّدة. إذا كان تطبيقك يتطلّب الاسترجاع\n(RAG) أو وكلاء أو مخرجات منظَّمة أو مسارات عمل مخصّصة، فستحتاج إلى بيئة تشغيل من جهة العميل\nأو استدلال على الخادم.</p>"
             },
             {
               "type": "callout",
-              "text": "Important: Even with standardized APIs, responses can vary widely as models in browsers are not uniform. You can contribute to the work that's already happening in the W3C Web AI Community Group to define shared interfaces for on-device inference. Standardization can help achieve consistent API availability and behavior across browsers.",
-              "html": "<strong>Important:</strong><span> Even with standardized APIs, responses can vary widely as models in\nbrowsers are not uniform. You can contribute to the work that's already\nhappening in the <a href=\"https://www.w3.org/groups/ig/webai/\">W3C Web AI Community Group</a>\nto define shared interfaces for on-device inference. Standardization can help\nachieve consistent API availability and behavior across browsers.</span>"
+              "text": "مهم: حتى مع واجهات برمجة التطبيقات الموحَّدة، يمكن أن تتفاوت الاستجابات بشكل كبير لأنّ النماذج في المتصفّحات ليست موحَّدة. يمكنك المساهمة في العمل الجاري بالفعل في مجموعة مجتمع W3C Web AI لتحديد واجهات مشتركة للاستدلال على الجهاز. يمكن أن يساعد التوحيد القياسي في تحقيق توفّر وسلوك متّسقين لواجهات برمجة التطبيقات عبر المتصفّحات.",
+              "html": "<strong>مهم:</strong><span> حتى مع واجهات برمجة التطبيقات الموحَّدة، يمكن أن تتفاوت الاستجابات بشكل كبير لأنّ النماذج في\nالمتصفّحات ليست موحَّدة. يمكنك المساهمة في العمل الجاري بالفعل\nفي <a href=\"https://www.w3.org/groups/ig/webai/\">مجموعة مجتمع W3C Web AI</a>\nلتحديد واجهات مشتركة للاستدلال على الجهاز. يمكن أن يساعد التوحيد القياسي\nفي تحقيق توفّر وسلوك متّسقين لواجهات برمجة التطبيقات عبر المتصفّحات.</span>"
             }
           ]
         },
         {
           "id": "custom_deployments_with_libraries",
-          "title": "Custom deployments with libraries",
+          "title": "عمليات النشر المخصّصة باستخدام المكتبات",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "When you hit the limits of built-in AI, you might want to try out custom AI libraries. They offer access to additional models and pipeline functionality, and some of them even provide options for custom training and fine-tuning.",
-              "html": "<p>When you hit the limits of built-in AI, you might want to try out custom AI\nlibraries. They offer access to additional models and pipeline functionality,\nand some of them even provide options for custom training and fine-tuning.</p>"
+              "text": "عندما تصل إلى حدود الذكاء الاصطناعي المضمَّن، قد ترغب في تجربة مكتبات الذكاء الاصطناعي المخصّصة. فهي توفّر إمكانية الوصول إلى نماذج إضافية ووظائف مسارات المعالجة، وبعضها يوفّر أيضًا خيارات للتدريب المخصّص والضبط الدقيق.",
+              "html": "<p>عندما تصل إلى حدود الذكاء الاصطناعي المضمَّن، قد ترغب في تجربة مكتبات الذكاء الاصطناعي\nالمخصّصة. فهي توفّر إمكانية الوصول إلى نماذج إضافية ووظائف مسارات المعالجة،\nوبعضها يوفّر أيضًا خيارات للتدريب المخصّص والضبط الدقيق.</p>"
             },
             {
               "type": "callout",
-              "text": "Note: In this section, we offer some of the most popular client-side libraries. Recommendations in this space will change as new libraries are deployed, and we aim to keep this module up-to-date. Is there a library you think we should cover? Share it with the AI team.",
-              "html": "<strong>Note:</strong><span> In this section, we offer some of the most popular client-side libraries.\nRecommendations in this space will change as new libraries are deployed, and we\naim to keep this module up-to-date. Is there a library you think we should\ncover? <a href=\"https://web.dev/articles/ai-team\">Share it with the AI team</a>.</span>"
+              "text": "ملاحظة: نعرض في هذا القسم بعضًا من أشهر المكتبات من جهة العميل. ستتغيّر التوصيات في هذا المجال مع طرح مكتبات جديدة، ونهدف إلى إبقاء هذه الوحدة محدَّثة. هل هناك مكتبة ترى أنّ علينا تغطيتها؟ شاركها مع فريق الذكاء الاصطناعي.",
+              "html": "<strong>ملاحظة:</strong><span> نعرض في هذا القسم بعضًا من أشهر المكتبات من جهة العميل.\nستتغيّر التوصيات في هذا المجال مع طرح مكتبات جديدة، ونهدف إلى إبقاء هذه الوحدة محدَّثة. هل هناك مكتبة ترى أنّ علينا\nتغطيتها؟ <a href=\"https://web.dev/articles/ai-team\">شاركها مع فريق الذكاء الاصطناعي</a>.</span>"
             },
             {
               "type": "table",
-              "text": "Library What it runs Training Best for Transformers.js Models from Huggingface, incl. multiple modalities No full training (some fine-tuning support) NLP pipelines, embeddings, small multimodal tasks TensorFlow.js TF/Keras models In-browser Vision tasks, audio tasks, custom classifiers WebLLM Smaller language models (such as Gemma, Mistral, Phi-3, or Qwen) Offline Chatbots, reasoning, agents, offline AI MediaPipe Task-specific vision models No Face/hand/pose apps, AR, gesture UIs ONNX Runtime Web Arbitrary ONNX models Offline Embeddings, safety filters, SEO scoring, custom machine learning Table 1: Overview of client-side AI libraries.",
-              "html": "<table>\n  <tbody><tr>\n    <td><strong>Library</strong></td>\n    <td><strong>What it runs</strong></td>\n    <td><strong>Training </strong></td>\n    <td><strong>Best for</strong></td>\n  </tr>\n  <tr>\n    <td><strong>Transformers.js</strong></td>\n    <td>Models from Huggingface, incl. multiple modalities</td>\n    <td>No full training (some fine-tuning support)</td>\n    <td>NLP pipelines, embeddings, small multimodal tasks</td>\n  </tr>\n  <tr>\n    <td><strong>TensorFlow.js</strong></td>\n    <td>TF/Keras models</td>\n    <td>In-browser</td>\n    <td>Vision tasks, audio tasks, custom classifiers</td>\n  </tr>\n  <tr>\n    <td><strong>WebLLM</strong></td>\n    <td>Smaller language models (such as Gemma, Mistral, Phi-3, or Qwen)</td>\n    <td>Offline</td>\n    <td>Chatbots, reasoning, agents, offline AI</td>\n  </tr>\n  <tr>\n    <td><strong>MediaPipe</strong></td>\n    <td>Task-specific vision models</td>\n    <td>No</td>\n    <td>Face/hand/pose apps, AR, gesture UIs</td>\n  </tr>\n  <tr>\n    <td><strong>ONNX Runtime Web</strong></td>\n    <td>Arbitrary ONNX models</td>\n    <td>Offline</td>\n    <td>Embeddings, safety filters, SEO scoring, custom machine learning</td>\n  </tr>\n  </tbody><caption>Table 1: Overview of client-side AI libraries.</caption>\n</table>"
+              "text": "المكتبة ما تشغّله التدريب الأنسب لـ Transformers.js نماذج من Huggingface، بما في ذلك الوسائط المتعدّدة بدون تدريب كامل (مع دعم بعض الضبط الدقيق) مسارات معالجة اللغة الطبيعية والتضمينات والمهام الصغيرة متعدّدة الوسائط TensorFlow.js نماذج TF/Keras داخل المتصفّح مهام الرؤية والصوت والمصنِّفات المخصّصة WebLLM نماذج لغوية أصغر (مثل Gemma أو Mistral أو Phi-3 أو Qwen) بلا اتصال بالإنترنت روبوتات المحادثة والاستدلال والوكلاء والذكاء الاصطناعي بلا اتصال MediaPipe نماذج رؤية مخصّصة لمهام محدّدة لا تطبيقات الوجه واليد والوضعية، والواقع المعزَّز، وواجهات الإيماءات ONNX Runtime Web أي نماذج بصيغة ONNX بلا اتصال بالإنترنت التضمينات ومرشّحات الأمان وتقييم SEO والتعلّم الآلي المخصّص الجدول 1: نظرة عامة على مكتبات الذكاء الاصطناعي من جهة العميل.",
+              "html": "<table>\n  <tbody><tr>\n    <td><strong>المكتبة</strong></td>\n    <td><strong>ما تشغّله</strong></td>\n    <td><strong>التدريب</strong></td>\n    <td><strong>الأنسب لـ</strong></td>\n  </tr>\n  <tr>\n    <td><strong>Transformers.js</strong></td>\n    <td>نماذج من Huggingface، بما في ذلك الوسائط المتعدّدة</td>\n    <td>بدون تدريب كامل (مع دعم بعض الضبط الدقيق)</td>\n    <td>مسارات معالجة اللغة الطبيعية والتضمينات والمهام الصغيرة متعدّدة الوسائط</td>\n  </tr>\n  <tr>\n    <td><strong>TensorFlow.js</strong></td>\n    <td>نماذج TF/Keras</td>\n    <td>داخل المتصفّح</td>\n    <td>مهام الرؤية والصوت والمصنِّفات المخصّصة</td>\n  </tr>\n  <tr>\n    <td><strong>WebLLM</strong></td>\n    <td>نماذج لغوية أصغر (مثل Gemma أو Mistral أو Phi-3 أو Qwen)</td>\n    <td>بلا اتصال بالإنترنت</td>\n    <td>روبوتات المحادثة والاستدلال والوكلاء والذكاء الاصطناعي بلا اتصال</td>\n  </tr>\n  <tr>\n    <td><strong>MediaPipe</strong></td>\n    <td>نماذج رؤية مخصّصة لمهام محدّدة</td>\n    <td>لا</td>\n    <td>تطبيقات الوجه واليد والوضعية، والواقع المعزَّز، وواجهات الإيماءات</td>\n  </tr>\n  <tr>\n    <td><strong>ONNX Runtime Web</strong></td>\n    <td>أي نماذج بصيغة ONNX</td>\n    <td>بلا اتصال بالإنترنت</td>\n    <td>التضمينات ومرشّحات الأمان وتقييم SEO والتعلّم الآلي المخصّص</td>\n  </tr>\n  </tbody><caption>الجدول 1: نظرة عامة على مكتبات الذكاء الاصطناعي من جهة العميل.</caption>\n</table>"
             }
           ]
         },
@@ -89287,13 +89288,13 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Transformers.js provides a channel to Huggingface, the biggest repository of open models. You can load and run thousands of pre-trained models from the Huggingface Hub, with no backend setup required. It abstracts common NLP and multimodal tasks through familiar pipelines (such as sentiment analysis, named entity recognition, summarization, and embeddings).",
-              "html": "<p><a href=\"https://web.dev/static/learn/ai/client-side/Transformers.js\">Transformers.js</a> provides a channel to <a href=\"https://huggingface.co/\">Huggingface</a>, the biggest repository of open models. You can load and run thousands of pre-trained models from the Huggingface Hub, with no backend setup required. It abstracts common NLP and multimodal tasks through familiar pipelines (such as sentiment analysis, named entity recognition, summarization, and embeddings).</p>"
+              "text": "توفّر Transformers.js قناة إلى Huggingface، أكبر مستودع للنماذج المفتوحة. يمكنك تحميل آلاف النماذج المدرَّبة مسبقًا من Huggingface Hub وتشغيلها، بدون أي إعداد لخلفية. وهي تبسّط مهام معالجة اللغة الطبيعية والمهام متعدّدة الوسائط الشائعة من خلال مسارات معالجة مألوفة (مثل تحليل المشاعر، والتعرّف على الكيانات المسمّاة، والتلخيص، والتضمينات).",
+              "html": "<p>توفّر <a href=\"https://web.dev/static/learn/ai/client-side/Transformers.js\">Transformers.js</a> قناة إلى <a href=\"https://huggingface.co/\">Huggingface</a>، أكبر مستودع للنماذج المفتوحة. يمكنك تحميل آلاف النماذج المدرَّبة مسبقًا من Huggingface Hub وتشغيلها، بدون أي إعداد لخلفية. وهي تبسّط مهام معالجة اللغة الطبيعية والمهام متعدّدة الوسائط الشائعة من خلال مسارات معالجة مألوفة (مثل تحليل المشاعر، والتعرّف على الكيانات المسمّاة، والتلخيص، والتضمينات).</p>"
             },
             {
               "type": "paragraph",
-              "text": "It's an excellent choice for developers who want flexible experimentation, swap-in/swap-out models from the HF Hub, or build rich multi-model workflows in the browser without maintaining server infrastructure.",
-              "html": "<p>It's an excellent choice for developers who want flexible experimentation, swap-in/swap-out models from the HF Hub, or build rich multi-model workflows in the browser without maintaining server infrastructure.</p>"
+              "text": "إنّها خيار ممتاز للمطوّرين الذين يريدون تجربة مرنة، أو تبديل النماذج من HF Hub بسهولة، أو إنشاء مسارات عمل غنية متعدّدة النماذج في المتصفّح بدون صيانة بنية أساسية للخادم.",
+              "html": "<p>إنّها خيار ممتاز للمطوّرين الذين يريدون تجربة مرنة، أو تبديل النماذج من HF Hub بسهولة، أو إنشاء مسارات عمل غنية متعدّدة النماذج في المتصفّح بدون صيانة بنية أساسية للخادم.</p>"
             }
           ]
         },
@@ -89303,13 +89304,13 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "TensorFlow.js lets you run TensorFlow and Keras models directly in the browser or Node.js. A major advantage is its large ecosystem of pre-trained models, covering tasks like image classification, object detection, and pose estimation, without custom work.",
-              "html": "<p><a href=\"https://www.tensorflow.org/js\">TensorFlow.js</a> lets you run TensorFlow and Keras models directly in the browser or Node.js. A major advantage is its <a href=\"https://www.tensorflow.org/hub\">large ecosystem of pre-trained models</a>, covering tasks like image classification, object detection, and pose estimation, without custom work.</p>"
+              "text": "تتيح لك TensorFlow.js تشغيل نماذج TensorFlow وKeras مباشرةً في المتصفّح أو Node.js. ومن مزاياها الكبيرة منظومتها الكبيرة من النماذج المدرَّبة مسبقًا، التي تغطي مهامًّا مثل تصنيف الصور واكتشاف الكائنات وتقدير الوضعية، بدون أي عمل مخصّص.",
+              "html": "<p>تتيح لك <a href=\"https://www.tensorflow.org/js\">TensorFlow.js</a> تشغيل نماذج TensorFlow وKeras مباشرةً في المتصفّح أو Node.js. ومن مزاياها الكبيرة <a href=\"https://www.tensorflow.org/hub\">منظومتها الكبيرة من النماذج المدرَّبة مسبقًا</a>، التي تغطي مهامًّا مثل تصنيف الصور واكتشاف الكائنات وتقدير الوضعية، بدون أي عمل مخصّص.</p>"
             },
             {
               "type": "paragraph",
-              "text": "TensorFlow.js is ideal if you want reliable in-browser inference for well-established tasks, don't need large and powerful generative models, and prefer a stable API with strong documentation and long-term support.",
-              "html": "<p>TensorFlow.js is ideal if you want reliable in-browser inference for well-established tasks, don't need large and powerful generative models, and prefer a stable API with strong documentation and long-term support.</p>"
+              "text": "تُعدّ TensorFlow.js مثالية إذا كنت تريد استدلالًا موثوقًا داخل المتصفّح لمهام راسخة، ولا تحتاج إلى نماذج توليدية كبيرة وقوية، وتفضّل واجهة برمجة تطبيقات مستقرة مع توثيق جيد ودعم طويل الأمد.",
+              "html": "<p>تُعدّ TensorFlow.js مثالية إذا كنت تريد استدلالًا موثوقًا داخل المتصفّح لمهام راسخة، ولا تحتاج إلى نماذج توليدية كبيرة وقوية، وتفضّل واجهة برمجة تطبيقات مستقرة مع توثيق جيد ودعم طويل الأمد.</p>"
             }
           ]
         },
@@ -89319,18 +89320,18 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "WebLLM executes language models in the browser, enabling client-side LLM experiences. It offers an API that supports any open weight model, allowing you to create a hybrid setup with minimal changes. Developers can also load custom MLC-compiled models, making it suitable for domain-specific assistants and offline applications.",
-              "html": "<p><a href=\"https://webllm.mlc.ai/\">WebLLM</a> executes language models in the browser,\nenabling client-side LLM experiences. It offers an API that supports any\nopen weight model, allowing you to create a hybrid setup with minimal changes.\nDevelopers can also load custom MLC-compiled models, making it suitable for\ndomain-specific assistants and offline applications.</p>"
+              "text": "تنفّذ WebLLM النماذج اللغوية في المتصفّح، مما يتيح تجارب نماذج لغوية كبيرة من جهة العميل. وتوفّر واجهة برمجة تطبيقات تدعم أي نموذج مفتوح الأوزان، مما يتيح لك إنشاء إعداد هجين مع تغييرات قليلة. ويمكن للمطوّرين أيضًا تحميل نماذج مخصّصة مُجمَّعة بواسطة MLC، مما يجعلها مناسبة للمساعدين المتخصّصين في مجال معيّن وللتطبيقات التي تعمل بلا اتصال.",
+              "html": "<p>تنفّذ <a href=\"https://webllm.mlc.ai/\">WebLLM</a> النماذج اللغوية في المتصفّح،\nمما يتيح تجارب نماذج لغوية كبيرة من جهة العميل. وتوفّر واجهة برمجة تطبيقات تدعم أي\nنموذج مفتوح الأوزان، مما يتيح لك إنشاء إعداد هجين مع تغييرات قليلة.\nويمكن للمطوّرين أيضًا تحميل نماذج مخصّصة مُجمَّعة بواسطة MLC، مما يجعلها مناسبة\nللمساعدين المتخصّصين في مجال معيّن وللتطبيقات التي تعمل بلا اتصال.</p>"
             },
             {
               "type": "paragraph",
-              "text": "WebLLM is the right choice when you want to offer conversational or agentic features on the client.",
-              "html": "<p>WebLLM is the right choice when you want to offer conversational or agentic\nfeatures on the client.</p>"
+              "text": "تُعدّ WebLLM الخيار المناسب عندما تريد تقديم ميزات محادثة أو ميزات قائمة على الوكلاء من جهة العميل.",
+              "html": "<p>تُعدّ WebLLM الخيار المناسب عندما تريد تقديم ميزات محادثة أو ميزات قائمة على الوكلاء\nمن جهة العميل.</p>"
             },
             {
               "type": "callout",
-              "text": "Tip: We've written a walkthrough of how to build a local chatbot with WebLLM.",
-              "html": "<strong>Tip:</strong><span> We've written a walkthrough of how to <a href=\"https://web.dev/articles/ai-chatbot-webllm\">build a local chatbot with WebLLM</a>.</span>"
+              "text": "نصيحة: كتبنا شرحًا تفصيليًا لكيفية إنشاء روبوت محادثة محلي باستخدام WebLLM.",
+              "html": "<strong>نصيحة:</strong><span> كتبنا شرحًا تفصيليًا لكيفية <a href=\"https://web.dev/articles/ai-chatbot-webllm\">إنشاء روبوت محادثة محلي باستخدام WebLLM</a>.</span>"
             }
           ]
         },
@@ -89340,18 +89341,18 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "MediaPipe specializes in computer vision tasks, including face detection, hand tracking, and segmentation. The library handles the full pipeline from pre-processing through inference and post-processing, offering stable real-time performance even on mid-range hardware. You'd likely use it for interactive visual features, fitness applications, or any other scenario that requires consistent and offline perception.",
-              "html": "<p><a href=\"https://ai.google.dev/edge/mediapipe/solutions/guide\">MediaPipe</a> specializes in\ncomputer vision tasks, including face detection, hand tracking, and\nsegmentation. The library handles the full pipeline from pre-processing through\ninference and post-processing, offering stable real-time performance even on\nmid-range hardware. You'd likely use it for interactive visual features, fitness\napplications, or any other scenario that requires consistent and offline\nperception.</p>"
+              "text": "تتخصّص MediaPipe في مهام الرؤية الحاسوبية، بما في ذلك اكتشاف الوجوه وتتبّع اليدين والتجزئة. تتعامل المكتبة مع مسار المعالجة الكامل بدءًا من المعالجة المسبقة وحتى الاستدلال والمعالجة اللاحقة، وتوفّر أداءً مستقرًا في الوقت الفعلي حتى على الأجهزة متوسطة المواصفات. ومن المرجّح أن تستخدمها في الميزات المرئية التفاعلية وتطبيقات اللياقة البدنية، أو أي سيناريو آخر يتطلّب إدراكًا متّسقًا وبلا اتصال بالإنترنت.",
+              "html": "<p>تتخصّص <a href=\"https://ai.google.dev/edge/mediapipe/solutions/guide\">MediaPipe</a> في\nمهام الرؤية الحاسوبية، بما في ذلك اكتشاف الوجوه وتتبّع اليدين\nوالتجزئة. تتعامل المكتبة مع مسار المعالجة الكامل بدءًا من المعالجة المسبقة وحتى\nالاستدلال والمعالجة اللاحقة، وتوفّر أداءً مستقرًا في الوقت الفعلي حتى على الأجهزة\nمتوسطة المواصفات. ومن المرجّح أن تستخدمها في الميزات المرئية التفاعلية وتطبيقات اللياقة\nالبدنية، أو أي سيناريو آخر يتطلّب إدراكًا متّسقًا\nوبلا اتصال بالإنترنت.</p>"
             },
             {
               "type": "paragraph",
-              "text": "MediaPipe also provides models for text and allows for advanced fine-tuning of language models.",
-              "html": "<p>MediaPipe also provides models for text and allows for advanced fine-tuning of\nlanguage models.</p>"
+              "text": "توفّر MediaPipe أيضًا نماذج للنصوص، وتتيح الضبط الدقيق المتقدّم للنماذج اللغوية.",
+              "html": "<p>توفّر MediaPipe أيضًا نماذج للنصوص، وتتيح الضبط الدقيق المتقدّم\nللنماذج اللغوية.</p>"
             },
             {
               "type": "callout",
-              "text": "Note: MediaPipe uses its own custom runtime MLDrift, written in C++. This is optimized for the models supported by the library.",
-              "html": "<strong>Note:</strong><span> MediaPipe uses its own custom runtime\n<a href=\"https://developers.googleblog.com/litert-maximum-performance-simplified/#:%7E:text=MLDrift%3A%20Best%20GPU%20Acceleration%20Yet\">MLDrift</a>, written in C++. This is\noptimized for the models supported by the library.</span>"
+              "text": "ملاحظة: تستخدم MediaPipe بيئة تشغيل مخصّصة خاصة بها هي MLDrift، مكتوبة بلغة C++. وهي محسَّنة للنماذج التي تدعمها المكتبة.",
+              "html": "<strong>ملاحظة:</strong><span> تستخدم MediaPipe بيئة تشغيل مخصّصة خاصة بها هي\n<a href=\"https://developers.googleblog.com/litert-maximum-performance-simplified/#:%7E:text=MLDrift%3A%20Best%20GPU%20Acceleration%20Yet\">MLDrift</a>، مكتوبة بلغة C++. وهي\nمحسَّنة للنماذج التي تدعمها المكتبة.</span>"
             }
           ]
         },
@@ -89361,34 +89362,34 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "ONNX Runtime Web (ORT-Web) is a flexible, high-performance engine for running models defined using the ONNX standard in the browser. This standard is framework-agnostic, so you can export models from PyTorch, TensorFlow, Keras, scikit-learn, and many other frameworks, and directly deploy them in your web app.",
-              "html": "<p><a href=\"https://onnxruntime.ai/docs/tutorials/web/\">ONNX Runtime Web</a> (ORT-Web) is a\nflexible, high-performance engine for running models defined using the\n<a href=\"https://onnx.ai/onnx/intro/concepts.html\">ONNX standard</a> in the browser. This\nstandard is framework-agnostic, so you can export models from PyTorch,\nTensorFlow, Keras, scikit-learn, and many other frameworks, and directly deploy\nthem in your web app.</p>"
+              "text": "تُعدّ ONNX Runtime Web (ORT-Web) محرّكًا مرنًا وعالي الأداء لتشغيل النماذج المعرَّفة باستخدام معيار ONNX في المتصفّح. هذا المعيار مستقل عن أي إطار عمل، لذلك يمكنك تصدير النماذج من PyTorch وTensorFlow وKeras وscikit-learn والعديد من أُطر العمل الأخرى، ونشرها مباشرةً في تطبيق الويب.",
+              "html": "<p>تُعدّ <a href=\"https://onnxruntime.ai/docs/tutorials/web/\">ONNX Runtime Web</a> (ORT-Web) محرّكًا\nمرنًا وعالي الأداء لتشغيل النماذج المعرَّفة باستخدام\n<a href=\"https://onnx.ai/onnx/intro/concepts.html\">معيار ONNX</a> في المتصفّح. هذا\nالمعيار مستقل عن أي إطار عمل، لذلك يمكنك تصدير النماذج من PyTorch\nوTensorFlow وKeras وscikit-learn والعديد من أُطر العمل الأخرى، ونشرها مباشرةً\nفي تطبيق الويب.</p>"
             },
             {
               "type": "paragraph",
-              "text": "ONNX models are widely represented on Huggingface, so ORT-Web is a great choice when you want to use a customized client-side model.",
-              "html": "<p>ONNX models are widely represented on Huggingface, so ORT-Web is a great choice\nwhen you want to use a <a href=\"https://web.dev/learn/ai/platform#choose_an_initial_platform\">customized client-side model</a>.</p>"
+              "text": "تتوفّر نماذج ONNX بكثرة على Huggingface، لذلك تُعدّ ORT-Web خيارًا رائعًا عندما تريد استخدام نموذج مخصّص من جهة العميل.",
+              "html": "<p>تتوفّر نماذج ONNX بكثرة على Huggingface، لذلك تُعدّ ORT-Web خيارًا رائعًا\nعندما تريد استخدام <a href=\"https://web.dev/learn/ai/platform#choose_an_initial_platform\">نموذج مخصّص من جهة العميل</a>.</p>"
             }
           ]
         },
         {
           "id": "runtimes",
-          "title": "Runtimes",
+          "title": "بيئات التشغيل",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "To run inference, client-side AI libraries rely on browser runtimes, lower-level execution backends that map operations to the underlying hardware. The runtime you use impacts the performance, memory usage, numerical stability, and device compatibility of your AI features.",
-              "html": "<p>To run inference, client-side AI libraries rely on browser <em>runtimes</em>,\nlower-level execution backends that map operations to the underlying hardware.\nThe runtime you use impacts the performance, memory usage,\n<span>numerical stability</span>,\nand device compatibility of your AI features.</p>"
+              "text": "لتشغيل الاستدلال، تعتمد مكتبات الذكاء الاصطناعي من جهة العميل على بيئات تشغيل المتصفّح، وهي واجهات تنفيذ منخفضة المستوى تربط العمليات بالأجهزة الأساسية. تؤثّر بيئة التشغيل التي تستخدمها في أداء ميزات الذكاء الاصطناعي واستخدامها للذاكرة واستقرارها العددي، وتوافقها مع الأجهزة.",
+              "html": "<p>لتشغيل الاستدلال، تعتمد مكتبات الذكاء الاصطناعي من جهة العميل على <em>بيئات تشغيل</em> المتصفّح،\nوهي واجهات تنفيذ منخفضة المستوى تربط العمليات بالأجهزة الأساسية.\nتؤثّر بيئة التشغيل التي تستخدمها في أداء ميزات الذكاء الاصطناعي واستخدامها للذاكرة\nو<span>استقرارها العددي</span>،\nوتوافقها مع الأجهزة.</p>"
             },
             {
               "type": "paragraph",
-              "text": "Most libraries abstract these details, but understanding runtimes helps you make informed architecture decisions and diagnose bottlenecks. The following table shows which major runtimes are supported by client-side AI libraries:",
-              "html": "<p>Most libraries abstract these details, but understanding runtimes helps you make\ninformed architecture decisions and diagnose bottlenecks. The following table\nshows which major runtimes are supported by client-side AI libraries:</p>"
+              "text": "تُخفي معظم المكتبات هذه التفاصيل، لكنّ فهم بيئات التشغيل يساعدك على اتخاذ قرارات معمارية مدروسة وتشخيص الاختناقات. يوضّح الجدول التالي بيئات التشغيل الرئيسية التي تدعمها مكتبات الذكاء الاصطناعي من جهة العميل:",
+              "html": "<p>تُخفي معظم المكتبات هذه التفاصيل، لكنّ فهم بيئات التشغيل يساعدك على اتخاذ\nقرارات معمارية مدروسة وتشخيص الاختناقات. يوضّح الجدول التالي\nبيئات التشغيل الرئيسية التي تدعمها مكتبات الذكاء الاصطناعي من جهة العميل:</p>"
             },
             {
               "type": "table",
-              "text": "Library Wasm WebGPU WebNN Transformers.js check check hourglass_top TensorFlow.js check hourglass_top close WebLLM hourglass_top check close MediaPipe check hourglass_top close ONNX Runtime Web check hourglass_top hourglass_top Table 2: Runtimes supported by client-side AI libraries.check = supported, close= not supported, hourglass_top = experimental or partially supported.",
-              "html": "<table>\n  <tbody><tr>\n    <td><strong>Library</strong></td>\n    <td><strong>Wasm</strong></td>\n    <td><strong>WebGPU</strong></td>\n    <td><strong>WebNN</strong></td>\n  </tr>\n  <tr>\n    <td><strong>Transformers.js</strong></td>\n    <td><span>check</span></td>\n    <td><span>check</span></td>\n    <td><span>hourglass_top</span></td>\n  </tr>\n  <tr>\n    <td><strong>TensorFlow.js</strong></td>\n    <td><span>check</span></td>\n    <td><span>hourglass_top</span></td>\n    <td><span>close</span></td>\n  </tr>\n  <tr>\n    <td><strong>WebLLM</strong></td>\n    <td><span>hourglass_top</span></td>\n    <td><span>check</span></td>\n    <td><span>close</span></td>\n  </tr>\n  <tr>\n    <td><strong>MediaPipe</strong></td>\n    <td><span>check</span></td>\n    <td><span>hourglass_top</span></td>\n    <td><span>close</span></td>\n  </tr>\n  <tr>\n    <td><strong>ONNX Runtime Web</strong></td>\n    <td><span>check</span></td>\n    <td><span>hourglass_top</span></td>\n    <td><span>hourglass_top</span></td>\n  </tr>\n  </tbody><caption><b>Table 2</b>: Runtimes supported by client-side AI libraries.<br><span>check</span> = supported, <span>close</span>= not supported, <span>hourglass_top</span> = experimental or partially supported.</caption>\n</table>"
+              "text": "المكتبة Wasm WebGPU WebNN Transformers.js check check hourglass_top TensorFlow.js check hourglass_top close WebLLM hourglass_top check close MediaPipe check hourglass_top close ONNX Runtime Web check hourglass_top hourglass_top الجدول 2: بيئات التشغيل التي تدعمها مكتبات الذكاء الاصطناعي من جهة العميل.check = مدعوم، close = غير مدعوم، hourglass_top = تجريبي أو مدعوم جزئيًا.",
+              "html": "<table>\n  <tbody><tr>\n    <td><strong>المكتبة</strong></td>\n    <td><strong>Wasm</strong></td>\n    <td><strong>WebGPU</strong></td>\n    <td><strong>WebNN</strong></td>\n  </tr>\n  <tr>\n    <td><strong>Transformers.js</strong></td>\n    <td><span>check</span></td>\n    <td><span>check</span></td>\n    <td><span>hourglass_top</span></td>\n  </tr>\n  <tr>\n    <td><strong>TensorFlow.js</strong></td>\n    <td><span>check</span></td>\n    <td><span>hourglass_top</span></td>\n    <td><span>close</span></td>\n  </tr>\n  <tr>\n    <td><strong>WebLLM</strong></td>\n    <td><span>hourglass_top</span></td>\n    <td><span>check</span></td>\n    <td><span>close</span></td>\n  </tr>\n  <tr>\n    <td><strong>MediaPipe</strong></td>\n    <td><span>check</span></td>\n    <td><span>hourglass_top</span></td>\n    <td><span>close</span></td>\n  </tr>\n  <tr>\n    <td><strong>ONNX Runtime Web</strong></td>\n    <td><span>check</span></td>\n    <td><span>hourglass_top</span></td>\n    <td><span>hourglass_top</span></td>\n  </tr>\n  </tbody><caption><b>الجدول 2</b>: بيئات التشغيل التي تدعمها مكتبات الذكاء الاصطناعي من جهة العميل.<br><span>check</span> = مدعوم، <span>close</span> = غير مدعوم، <span>hourglass_top</span> = تجريبي أو مدعوم جزئيًا.</caption>\n</table>"
             }
           ]
         },
@@ -89398,18 +89399,18 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "WebAssembly (Wasm) runs optimized CPU-bound code in the browser at near-native speed. It's the most universally supported machine learning runtime and works across all browsers, platforms, and hardware.",
-              "html": "<p><a href=\"https://webassembly.org/\">WebAssembly (Wasm)</a> runs optimized CPU-bound code in\nthe browser at near-native speed. It's the most universally supported machine\nlearning runtime and works across all browsers, platforms, and hardware.</p>"
+              "text": "تشغّل WebAssembly (Wasm) الأكواد المحسَّنة المعتمدة على وحدة المعالجة المركزية في المتصفّح بسرعة قريبة من السرعة الأصلية. وهي بيئة تشغيل التعلّم الآلي الأكثر دعمًا على نطاق واسع، وتعمل على جميع المتصفّحات والمنصات والأجهزة.",
+              "html": "<p>تشغّل <a href=\"https://webassembly.org/\">WebAssembly (Wasm)</a> الأكواد المحسَّنة المعتمدة على وحدة المعالجة المركزية في\nالمتصفّح بسرعة قريبة من السرعة الأصلية. وهي بيئة تشغيل التعلّم الآلي الأكثر دعمًا\nعلى نطاق واسع، وتعمل على جميع المتصفّحات والمنصات والأجهزة.</p>"
             },
             {
               "type": "paragraph",
-              "text": "Wasm supports SIMD (single instruction, multiple data) and multithreading (where allowed), so it's well-suited for smaller ML workloads, such as embeddings, classifiers, and ranking models. Wasm doesn't use the GPU, so it's slower for larger matrix multiplications, but it remains a great fallback.",
-              "html": "<p>Wasm supports <a href=\"https://developer.chrome.com/blog/io24-webassembly-webgpu-1#faster_compute\">SIMD</a>\n(single instruction, multiple data) and multithreading (where allowed), so it's\nwell-suited for smaller ML workloads, such as embeddings, classifiers, and\nranking models. Wasm doesn't use the GPU, so it's slower for larger matrix\nmultiplications, but it remains a great fallback.</p>"
+              "text": "تدعم Wasm SIMD (تعليمة واحدة وبيانات متعدّدة) والمعالجة المتعدّدة الخيوط (حيثما يُسمح بذلك)، لذلك فهي مناسبة لأعباء التعلّم الآلي الأصغر، مثل التضمينات والمصنِّفات ونماذج الترتيب. لا تستخدم Wasm وحدة معالجة الرسومات، لذلك فهي أبطأ في عمليات ضرب المصفوفات الأكبر، لكنّها تظل خيارًا احتياطيًا رائعًا.",
+              "html": "<p>تدعم Wasm <a href=\"https://developer.chrome.com/blog/io24-webassembly-webgpu-1#faster_compute\">SIMD</a>\n(تعليمة واحدة وبيانات متعدّدة) والمعالجة المتعدّدة الخيوط (حيثما يُسمح بذلك)، لذلك فهي\nمناسبة لأعباء التعلّم الآلي الأصغر، مثل التضمينات والمصنِّفات\nونماذج الترتيب. لا تستخدم Wasm وحدة معالجة الرسومات، لذلك فهي أبطأ في عمليات ضرب\nالمصفوفات الأكبر، لكنّها تظل خيارًا احتياطيًا رائعًا.</p>"
             },
             {
               "type": "paragraph",
-              "text": "If WebGPU is unavailable, Wasm keeps your features running.",
-              "html": "<p>If WebGPU is unavailable, Wasm keeps your features running.</p>"
+              "text": "إذا لم تكن WebGPU متاحة، فإنّ Wasm تُبقي ميزاتك قيد التشغيل.",
+              "html": "<p>إذا لم تكن WebGPU متاحة، فإنّ Wasm تُبقي ميزاتك قيد التشغيل.</p>"
             }
           ]
         },
@@ -89424,13 +89425,13 @@
             },
             {
               "type": "paragraph",
-              "text": "WebGPU is a graphics API that's built for ML workloads. It delivers major speed improvements over Wasm, and can run larger generative models, multi-head attention, and high-dimensional embeddings fully on the client. Libraries rely on WebGPU to achieve LLM inference in the browser, such as WebLLM, Transformers.js, and ONNX Runtime Web,.",
-              "html": "<p><a href=\"https://developer.chrome.com/docs/web-platform/webgpu/overview\">WebGPU</a> is a\ngraphics API that's built for ML workloads. It delivers major speed improvements\nover Wasm, and can run larger generative models, multi-head attention, and\nhigh-dimensional embeddings fully on the client. Libraries rely on WebGPU to\nachieve LLM inference in the browser, such as WebLLM, Transformers.js, and ONNX\nRuntime Web,.</p>"
+              "text": "تُعدّ WebGPU واجهة برمجة تطبيقات للرسومات مصمَّمة لأعباء التعلّم الآلي. وهي توفّر تحسينات كبيرة في السرعة مقارنةً بـ Wasm، ويمكنها تشغيل نماذج توليدية أكبر وانتباه متعدّد الرؤوس وتضمينات عالية الأبعاد بالكامل على العميل. تعتمد المكتبات على WebGPU لتنفيذ استدلال النماذج اللغوية الكبيرة في المتصفّح، مثل WebLLM وTransformers.js وONNX Runtime Web.",
+              "html": "<p>تُعدّ <a href=\"https://developer.chrome.com/docs/web-platform/webgpu/overview\">WebGPU</a>\nواجهة برمجة تطبيقات للرسومات مصمَّمة لأعباء التعلّم الآلي. وهي توفّر تحسينات كبيرة في السرعة\nمقارنةً بـ Wasm، ويمكنها تشغيل نماذج توليدية أكبر وانتباه متعدّد الرؤوس\nوتضمينات عالية الأبعاد بالكامل على العميل. تعتمد المكتبات على WebGPU\nلتنفيذ استدلال النماذج اللغوية الكبيرة في المتصفّح، مثل WebLLM وTransformers.js وONNX\nRuntime Web.</p>"
             },
             {
               "type": "paragraph",
-              "text": "Browser support is growing quickly, but you should still consider providing Wasm fallbacks for unsupported devices.",
-              "html": "<p><a href=\"https://web.dev/blog/webgpu-supported-major-browsers\">Browser support is growing quickly</a>, but\nyou should still consider providing Wasm fallbacks for unsupported devices.</p>"
+              "text": "يتزايد دعم المتصفّحات بسرعة، لكن لا يزال عليك التفكير في توفير بدائل Wasm للأجهزة غير المدعومة.",
+              "html": "<p><a href=\"https://web.dev/blog/webgpu-supported-major-browsers\">يتزايد دعم المتصفّحات بسرعة</a>، لكن\nلا يزال عليك التفكير في توفير بدائل Wasm للأجهزة غير المدعومة.</p>"
             }
           ]
         },
@@ -89445,41 +89446,41 @@
             },
             {
               "type": "paragraph",
-              "text": "WebNN lets the browser run machine learning workloads on whatever hardware accelerator the device provides, whether it's GPUs, NPUs, or other specialized chips. ML operations such as matrix multiplications, convolutions, and activations are executed on the most efficient available path.",
-              "html": "<p>WebNN lets the browser run machine learning workloads on whatever hardware\naccelerator the device provides, whether it's GPUs, NPUs, or other specialized\nchips. ML operations such as matrix multiplications, convolutions, and\nactivations are executed on the most efficient available path.</p>"
+              "text": "تتيح WebNN للمتصفّح تشغيل أعباء التعلّم الآلي على أي مسرّع أجهزة يوفّره الجهاز، سواء كان وحدات معالجة رسومات أو وحدات معالجة عصبية أو شرائح متخصّصة أخرى. تُنفَّذ عمليات التعلّم الآلي مثل ضرب المصفوفات والالتفافات ودوال التنشيط على أكثر المسارات المتاحة كفاءةً.",
+              "html": "<p>تتيح WebNN للمتصفّح تشغيل أعباء التعلّم الآلي على أي مسرّع\nأجهزة يوفّره الجهاز، سواء كان وحدات معالجة رسومات أو وحدات معالجة عصبية أو شرائح متخصّصة\nأخرى. تُنفَّذ عمليات التعلّم الآلي مثل ضرب المصفوفات والالتفافات\nودوال التنشيط على أكثر المسارات المتاحة كفاءةً.</p>"
             }
           ]
         },
         {
           "id": "your_takeaways",
-          "title": "Your takeaways",
+          "title": "أهم ما تعلّمته",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Client-side AI lets web developers add intelligence without relying on servers, either through built-in browser models or custom libraries. Built-in AI is ideal for fast prototyping and lightweight, well-scoped features, while custom libraries offer greater flexibility, model choice, and control at the cost of higher complexity.",
-              "html": "<p>Client-side AI lets web developers add intelligence without relying on servers,\neither through built-in browser models or custom libraries. Built-in AI is ideal\nfor fast prototyping and lightweight, well-scoped features, while custom\nlibraries offer greater flexibility, model choice, and control at the cost of\nhigher complexity.</p>"
+              "text": "يتيح الذكاء الاصطناعي من جهة العميل لمطوّري الويب إضافة الذكاء بدون الاعتماد على الخوادم، سواء من خلال نماذج المتصفّح المضمَّنة أو المكتبات المخصّصة. يُعدّ الذكاء الاصطناعي المضمَّن مثاليًا للنماذج الأولية السريعة والميزات الخفيفة المحدّدة النطاق، بينما توفّر المكتبات المخصّصة مرونة أكبر وخيارات أوسع للنماذج وتحكّمًا أكبر، مقابل تعقيد أعلى.",
+              "html": "<p>يتيح الذكاء الاصطناعي من جهة العميل لمطوّري الويب إضافة الذكاء بدون الاعتماد على الخوادم،\nسواء من خلال نماذج المتصفّح المضمَّنة أو المكتبات المخصّصة. يُعدّ الذكاء الاصطناعي المضمَّن مثاليًا\nللنماذج الأولية السريعة والميزات الخفيفة المحدّدة النطاق، بينما توفّر المكتبات\nالمخصّصة مرونة أكبر وخيارات أوسع للنماذج وتحكّمًا أكبر، مقابل\nتعقيد أعلى.</p>"
             },
             {
               "type": "paragraph",
-              "text": "Once you understand the trade-offs between these options and the runtimes they rely on, you can better choose your stack, which may change as your application's needs evolve.",
-              "html": "<p>Once you understand the trade-offs between these options and the runtimes they\nrely on, you can better choose your stack, which may change as your\napplication's needs evolve.</p>"
+              "text": "بمجرد أن تفهم المقايضات بين هذين الخيارين وبيئات التشغيل التي يعتمدان عليها، يمكنك اختيار حزمتك بشكل أفضل، وقد تتغيّر مع تطوّر احتياجات تطبيقك.",
+              "html": "<p>بمجرد أن تفهم المقايضات بين هذين الخيارين وبيئات التشغيل التي\nيعتمدان عليها، يمكنك اختيار حزمتك بشكل أفضل، وقد تتغيّر\nمع تطوّر احتياجات تطبيقك.</p>"
             }
           ]
         },
         {
           "id": "resources",
-          "title": "Resources",
+          "title": "الموارد",
           "blocks": [
             {
               "type": "list",
-              "text": "Read Jason Mayes' article, Life on the Edge with Web AI.",
-              "html": "<ul>\n<li>Read Jason Mayes' article, <a href=\"https://linkedin.com/feed/update/urn:li:activity:7402010727076835328/\">Life on the Edge with Web AI</a>.</li>\n</ul>"
+              "text": "اقرأ مقالة جيسون مايز، Life on the Edge with Web AI.",
+              "html": "<ul>\n<li>اقرأ مقالة جيسون مايز، <a href=\"https://linkedin.com/feed/update/urn:li:activity:7402010727076835328/\">Life on the Edge with Web AI</a>.</li>\n</ul>"
             }
           ]
         },
         {
           "id": "check_your_understanding",
-          "title": "Check your understanding",
+          "title": "التحقّق من فهمك",
           "blocks": []
         }
       ],
@@ -89489,19 +89490,19 @@
           "lessonId": "ai/client-side",
           "sectionId": "check_your_understanding",
           "type": "multiple-choice",
-          "prompt": "What is a key advantage of using browser-supplied models, in comparison to custom client-side libraries?",
+          "prompt": "ما الميزة الأساسية لاستخدام النماذج التي يوفّرها المتصفّح مقارنةً بالمكتبات المخصّصة من جهة العميل؟",
           "options": [
-            "Browser models allows for full custom training of large models.",
-            "Browser models let you prototype and focus on product behavior, without managing model downloads or infrastructure.",
-            "Browser models guarantee uniform support across all browsers and versions.",
-            "Browser models support infinite context windows and open-ended reasoning."
+            "تتيح نماذج المتصفّح التدريب المخصّص الكامل للنماذج الكبيرة.",
+            "تتيح لك نماذج المتصفّح إنشاء نماذج أولية والتركيز على سلوك المنتج، بدون إدارة عمليات تنزيل النماذج أو البنية الأساسية.",
+            "تضمن نماذج المتصفّح دعمًا موحّدًا في جميع المتصفّحات والإصدارات.",
+            "تدعم نماذج المتصفّح نوافذ سياق غير محدودة واستدلالًا مفتوحًا."
           ],
           "answer": [
             "1"
           ],
-          "explanation": "Browser models allows for full custom training of large models.: That's incorrect.\nBrowser models let you prototype and focus on product behavior, without managing model downloads or infrastructure.: Great job, that's correct!\nBrowser models guarantee uniform support across all browsers and versions.: That's incorrect.\nBrowser models support infinite context windows and open-ended reasoning.: That's incorrect.",
+          "explanation": "تتيح نماذج المتصفّح التدريب المخصّص الكامل للنماذج الكبيرة.: إجابة غير صحيحة.\nتتيح لك نماذج المتصفّح إنشاء نماذج أولية والتركيز على سلوك المنتج، بدون إدارة عمليات تنزيل النماذج أو البنية الأساسية.: أحسنت، إجابتك صحيحة.\nتضمن نماذج المتصفّح دعمًا موحّدًا في جميع المتصفّحات والإصدارات.: إجابة غير صحيحة.\nتدعم نماذج المتصفّح نوافذ سياق غير محدودة واستدلالًا مفتوحًا.: إجابة غير صحيحة.",
           "hints": [
-            "Revisit the source section before trying again."
+            "راجع هذا الجزء من الدرس قبل المحاولة مرة أخرى."
           ],
           "difficulty": 1,
           "origin": "source",
@@ -89513,7 +89514,7 @@
           "lessonId": "ai/client-side",
           "sectionId": "check_your_understanding",
           "type": "multiple-choice",
-          "prompt": "If you want to use a runtime for ML that works across browsers, which should you use?",
+          "prompt": "إذا أردت استخدام بيئة تشغيل للتعلّم الآلي تعمل عبر المتصفّحات، فأيّها ينبغي أن تستخدم؟",
           "options": [
             "WebGPU",
             "WebNN",
@@ -89523,9 +89524,9 @@
           "answer": [
             "2"
           ],
-          "explanation": "WebGPU: That's incorrect.\nWebNN: That's incorrect.\nWebAssembly (Wasm): Great job, that's correct!\nNode.js: That's incorrect.",
+          "explanation": "WebGPU: إجابة غير صحيحة.\nWebNN: إجابة غير صحيحة.\nWebAssembly (Wasm): أحسنت، إجابتك صحيحة.\nNode.js: إجابة غير صحيحة.",
           "hints": [
-            "Revisit the source section before trying again."
+            "راجع هذا الجزء من الدرس قبل المحاولة مرة أخرى."
           ],
           "difficulty": 1,
           "origin": "source",
@@ -89537,19 +89538,19 @@
           "lessonId": "ai/client-side",
           "sectionId": "check_your_understanding",
           "type": "multiple-choice",
-          "prompt": "When should you choose WebLLM as your client-side library?",
+          "prompt": "متى ينبغي أن تختار WebLLM كمكتبة من جهة العميل؟",
           "options": [
-            "When you need to run computer vision tasks, like face detection.",
-            "When you want to offer conversational or agentic features using smaller language models in the browser.",
-            "When you want to run strictly server-side inference.",
-            "When you need to process audio signals with signal processing."
+            "عندما تحتاج إلى تشغيل مهام الرؤية الحاسوبية، مثل اكتشاف الوجوه.",
+            "عندما تريد تقديم ميزات محادثة أو ميزات قائمة على الوكلاء باستخدام نماذج لغوية أصغر في المتصفّح.",
+            "عندما تريد تشغيل الاستدلال على الخادم فقط.",
+            "عندما تحتاج إلى معالجة الإشارات الصوتية."
           ],
           "answer": [
             "1"
           ],
-          "explanation": "When you need to run computer vision tasks, like face detection.: That's incorrect.\nWhen you want to offer conversational or agentic features using smaller language models in the browser.: Great job, that's correct!\nWhen you want to run strictly server-side inference.: That's incorrect.\nWhen you need to process audio signals with signal processing.: That's incorrect.",
+          "explanation": "عندما تحتاج إلى تشغيل مهام الرؤية الحاسوبية، مثل اكتشاف الوجوه.: إجابة غير صحيحة.\nعندما تريد تقديم ميزات محادثة أو ميزات قائمة على الوكلاء باستخدام نماذج لغوية أصغر في المتصفّح.: أحسنت، إجابتك صحيحة.\nعندما تريد تشغيل الاستدلال على الخادم فقط.: إجابة غير صحيحة.\nعندما تحتاج إلى معالجة الإشارات الصوتية.: إجابة غير صحيحة.",
           "hints": [
-            "Revisit the source section before trying again."
+            "راجع هذا الجزء من الدرس قبل المحاولة مرة أخرى."
           ],
           "difficulty": 1,
           "origin": "source",
@@ -89561,19 +89562,19 @@
           "lessonId": "ai/client-side",
           "sectionId": "check_your_understanding",
           "type": "multiple-choice",
-          "prompt": "What is a limitation of client-side AI that developers should plan for?",
+          "prompt": "ما القيد الذي ينبغي أن يخطّط له المطوّرون في الذكاء الاصطناعي من جهة العميل؟",
           "options": [
-            "Client-side AI requires a paid subscription for every API call.",
-            "The models are intentionally small and less suitable for complex reasoning or open-ended conversation.",
-            "Client-side AI forces all data to be sent to a central server for processing.",
-            "Client-side AI only works on mobile devices."
+            "يتطلّب الذكاء الاصطناعي من جهة العميل اشتراكًا مدفوعًا لكل استدعاء لواجهة برمجة التطبيقات.",
+            "النماذج صغيرة عن قصد، وأقل ملاءمة للاستدلال المعقّد أو المحادثات المفتوحة.",
+            "يفرض الذكاء الاصطناعي من جهة العميل إرسال جميع البيانات إلى خادم مركزي لمعالجتها.",
+            "يعمل الذكاء الاصطناعي من جهة العميل على الأجهزة الجوّالة فقط."
           ],
           "answer": [
             "1"
           ],
-          "explanation": "Client-side AI requires a paid subscription for every API call.: That's incorrect.\nThe models are intentionally small and less suitable for complex reasoning or open-ended conversation.: Great job, that's correct!\nClient-side AI forces all data to be sent to a central server for processing.: That's incorrect.\nClient-side AI only works on mobile devices.: That's incorrect.",
+          "explanation": "يتطلّب الذكاء الاصطناعي من جهة العميل اشتراكًا مدفوعًا لكل استدعاء لواجهة برمجة التطبيقات.: إجابة غير صحيحة.\nالنماذج صغيرة عن قصد، وأقل ملاءمة للاستدلال المعقّد أو المحادثات المفتوحة.: أحسنت، إجابتك صحيحة.\nيفرض الذكاء الاصطناعي من جهة العميل إرسال جميع البيانات إلى خادم مركزي لمعالجتها.: إجابة غير صحيحة.\nيعمل الذكاء الاصطناعي من جهة العميل على الأجهزة الجوّالة فقط.: إجابة غير صحيحة.",
           "hints": [
-            "Revisit the source section before trying again."
+            "راجع هذا الجزء من الدرس قبل المحاولة مرة أخرى."
           ],
           "difficulty": 1,
           "origin": "source",
@@ -89588,7 +89589,7 @@
       "parserVersion": "1.0.0",
       "contentVersion": 1,
       "status": "published",
-      "language": "en"
+      "language": "ar"
     },
     {
       "url": "https://web.dev/learn/ai/prompt-engineering",
