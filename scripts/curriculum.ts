@@ -2,6 +2,7 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { fetchPage, locale } from './discover';
 import { parseLesson } from './parser';
 import { enrich } from './enrichment';
+import { bankFor, loadBank } from './bank';
 import type { Course, Lesson } from '../src/lib/model';
 type Discovery = {
   discoveredAt: string;
@@ -43,6 +44,8 @@ export function validate(courses: Course[], lessons: Lesson[]) {
   }
   return errors;
 }
+let bankCache: ReturnType<typeof loadBank> | null = null;
+const loadBankCache = () => (bankCache ??= loadBank());
 const action = process.argv[2] || 'sync';
 if (process.argv[1]?.endsWith('curriculum.ts')) {
   const discovery: Discovery = JSON.parse(
@@ -149,7 +152,9 @@ if (process.argv[1]?.endsWith('curriculum.ts')) {
           (rawDescription === '>-' || rawDescription === ''
             ? ''
             : lesson.description);
-        lesson.questions.push(...enrich(lesson));
+        const authored = bankFor(loadBankCache(), lesson);
+        if (authored) lesson.questions = authored;
+        else lesson.questions.push(...enrich(lesson));
         const prev = old.find((x) => x.id === l.id);
         if (prev?.hash === lesson.hash) {
           lessons.push({

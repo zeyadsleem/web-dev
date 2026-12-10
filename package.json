@@ -22,6 +22,7 @@
     "curriculum:validate": "tsx scripts/curriculum.ts validate",
     "questions:generate": "tsx scripts/questions.ts generate",
     "questions:validate": "tsx scripts/questions.ts validate",
+    "questions:bank": "tsx scripts/questions-bank.ts",
     "db:prepare": "tsx scripts/import-db.ts",
     "db:import": "npm run db:prepare && wrangler d1 execute learn-lab --local --file data/import.sql",
     "db:types": "wrangler types"

@@ -33,6 +33,15 @@ for (const l of data.lessons) {
   sql.push(
     `DELETE FROM lesson_sections WHERE lesson_id=${q(l.id)} AND id NOT IN (${l.sections.map((s) => q(s.id)).join(',')});`,
   );
+  // Retire questions the authored bank no longer contains: delete the unattempted,
+  // keep attempted history and drop them out of circulation.
+  const ids = l.questions.map((x) => q(x.id)).join(',') || "''";
+  sql.push(
+    `DELETE FROM questions WHERE lesson_id=${q(l.id)} AND id NOT IN (${ids}) AND id NOT IN (SELECT question_id FROM question_attempts);`,
+  );
+  sql.push(
+    `UPDATE questions SET status='needs-review' WHERE lesson_id=${q(l.id)} AND id NOT IN (${ids});`,
+  );
   for (const x of l.questions)
     sql.push(
       `INSERT INTO questions VALUES (${[x.id, l.id, x.sectionId, x.type, JSON.stringify(x), x.status, x.sourceHash].map(q)}) ON CONFLICT(id) DO UPDATE SET section_id=excluded.section_id,type=excluded.type,payload=excluded.payload,status=excluded.status,source_hash=excluded.source_hash;`,
