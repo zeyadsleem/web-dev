@@ -81,9 +81,7 @@ test('study, fail, review, answer, complete, and resume persisted — التقد
     await card.getByRole('button', { name: 'تحقق من الإجابة' }).click();
     await expect(card.getByRole('status')).toContainText('إجابة صحيحة.');
   }
-  await page
-    .getByRole('button', { name: 'Complete lesson & save — التقدم' })
-    .click();
+  await page.getByRole('button', { name: 'أكمل الدرس واحفظ التقدم ✓' }).click();
   await expect(
     page.getByRole('heading', { name: 'أكملت الدرس. أحسنت!' }),
   ).toBeVisible();
