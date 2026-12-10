@@ -41,8 +41,9 @@
       >{dark ? '☀' : '◐'}</button
     >{#if data.user}<form method="POST" action="/auth/logout">
         <button class="subtle">تسجيل الخروج</button>
-      </form>{:else}<a class="button small" href="/auth/github"
-        >الدخول باستخدام GitHub ↗</a
+      </form>{:else if data.signInAvailable}<a
+        class="button small"
+        href="/auth/github">الدخول باستخدام GitHub ↗</a
       >{/if}
   </nav>
 </header>

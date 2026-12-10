@@ -60,6 +60,7 @@ test('answers a quiz, sees the score, and keeps it after a reload with no accoun
 }) => {
   const target = lesson('css/box-model');
   await open(page, '/lessons/css/box-model');
+  await expect(page.locator('header a[href="/auth/github"]')).toHaveCount(0);
   await expect(page.locator('.question a[href="/auth/github"]')).toHaveCount(0);
   await expect(page.locator('.completion a[href="/auth/github"]')).toHaveCount(
     0,
