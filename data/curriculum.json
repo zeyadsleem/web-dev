@@ -7225,7 +7225,7 @@
             {
               "type": "paragraph",
               "text": "السمة slot هي سمة عمومية يتم استخدامها لاستبدال محتوى <slot> في <template>. في العنصر المخصص الخاص بنا، يكون العنصر الذي يتضمن سمة الفتحة هي <legend>. لا داعي للقلق. في النموذج، سيتم استبدال <slot name=\"star-rating-legend\"> بـ <anyElement slot=\"star-rating-legend\">، حيث يمكن أن يكون <anyElement> أي عنصر، حتى عنصرًا مخصصًا آخر.",
-              "html": "<p>السمة <a href=\"https://developer.mozilla.orgdocs/Web/HTML/Global_attributes/slot\">slot</a> هي سمة عمومية يتم استخدامها\nلاستبدال محتوى <code>&lt;slot&gt;</code> في <code>&lt;template&gt;</code>. في العنصر المخصص الخاص بنا، يكون العنصر الذي يتضمن سمة الفتحة\nهي <code>&lt;legend&gt;</code>. لا داعي للقلق. في النموذج، سيتم استبدال <code>&lt;slot name=\"star-rating-legend\"&gt;</code> بـ <code>&lt;anyElement slot=\"star-rating-legend\"&gt;</code>،\nحيث يمكن أن يكون <code>&lt;anyElement&gt;</code> أي عنصر، حتى عنصرًا مخصصًا آخر.</p>"
+              "html": "<p>السمة <a href=\"https://developer.mozilla.org/docs/Web/HTML/Global_attributes/slot\">slot</a> هي سمة عمومية يتم استخدامها\nلاستبدال محتوى <code>&lt;slot&gt;</code> في <code>&lt;template&gt;</code>. في العنصر المخصص الخاص بنا، يكون العنصر الذي يتضمن سمة الفتحة\nهي <code>&lt;legend&gt;</code>. لا داعي للقلق. في النموذج، سيتم استبدال <code>&lt;slot name=\"star-rating-legend\"&gt;</code> بـ <code>&lt;anyElement slot=\"star-rating-legend\"&gt;</code>،\nحيث يمكن أن يكون <code>&lt;anyElement&gt;</code> أي عنصر، حتى عنصرًا مخصصًا آخر.</p>"
             }
           ]
         },
