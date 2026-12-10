@@ -47,19 +47,19 @@ test('study, fail, review, answer, complete, and resume persisted — التقد
   };
   const lesson = data.lessons.find((l) => l.id === 'html/overview')!;
   await page.goto('/lessons/html/overview', { waitUntil: 'domcontentloaded' });
-  const source = lesson.questions.find((q) => q.origin === 'source')!;
+  const target = lesson.questions.find((q) => q.options.length > 1)!;
   let card = page.locator('.question').filter({
-    has: page.getByRole('heading', { name: source.prompt, exact: true }),
+    has: page.getByRole('heading', { name: target.prompt, exact: true }),
   });
-  const incorrect = source.options.findIndex(
-    (_, i) => !source.answer.includes(String(i)),
+  const incorrect = target.options.findIndex(
+    (_, i) => !target.answer.includes(String(i)),
   );
   await card.locator(`input[value="${incorrect}"]`).check();
   await card.getByRole('button', { name: 'تحقق من الإجابة' }).click();
   await expect(card.getByRole('status')).toContainText('الإجابة غير صحيحة');
   await page.goto('/review', { waitUntil: 'domcontentloaded' });
   await expect(
-    page.getByRole('heading', { name: source.prompt, exact: true }),
+    page.getByRole('heading', { name: target.prompt, exact: true }),
   ).toBeVisible();
   await page.goto('/lessons/html/overview', { waitUntil: 'domcontentloaded' });
   for (const q of lesson.questions) {
