@@ -1,18 +1,18 @@
 import { createHighlighterCore } from 'shiki/core';
 import { createJavaScriptRegexEngine } from 'shiki/engine/javascript';
-import githubLight from '@shikijs/themes/github-light';
-import githubDark from '@shikijs/themes/github-dark';
-import html from '@shikijs/langs/html';
-import css from '@shikijs/langs/css';
-import javascript from '@shikijs/langs/javascript';
-import typescript from '@shikijs/langs/typescript';
-import json from '@shikijs/langs/json';
-import markdown from '@shikijs/langs/markdown';
-import bash from '@shikijs/langs/bash';
-import python from '@shikijs/langs/python';
-import php from '@shikijs/langs/php';
-import xml from '@shikijs/langs/xml';
-import java from '@shikijs/langs/java';
+import githubLight from 'shiki/dist/themes/github-light.mjs';
+import githubDark from 'shiki/dist/themes/github-dark.mjs';
+import html from 'shiki/dist/langs/html.mjs';
+import css from 'shiki/dist/langs/css.mjs';
+import javascript from 'shiki/dist/langs/javascript.mjs';
+import typescript from 'shiki/dist/langs/typescript.mjs';
+import json from 'shiki/dist/langs/json.mjs';
+import markdown from 'shiki/dist/langs/markdown.mjs';
+import bash from 'shiki/dist/langs/bash.mjs';
+import python from 'shiki/dist/langs/python.mjs';
+import php from 'shiki/dist/langs/php.mjs';
+import xml from 'shiki/dist/langs/xml.mjs';
+import java from 'shiki/dist/langs/java.mjs';
 
 // Workers forbid runtime WebAssembly compilation, so the default shiki bundle
 // (Oniguruma WASM) throws on every lesson that has a code block. Use the pure
