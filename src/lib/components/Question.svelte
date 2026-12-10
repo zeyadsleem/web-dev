@@ -1,13 +1,19 @@
 <script lang="ts">
   import { enhance } from '$app/forms';
   import type { Question } from '$lib/model';
+  import { recordAnswer, type StoredAnswer } from '$lib/local-progress';
   let {
     question,
+    lessonId,
+    lessonTitle = '',
     signedIn = false,
     result,
     passed = false,
+    stored,
   }: {
     question: Omit<Question, 'answer' | 'explanation'>;
+    lessonId: string;
+    lessonTitle?: string;
     signedIn?: boolean;
     result?: {
       questionId?: string;
@@ -16,14 +22,51 @@
       message?: string;
     } | null;
     passed?: boolean;
+    stored?: StoredAnswer;
   } = $props();
-  let answer = $state('');
   let hint = $state(false);
   let busy = $state(false);
+  // What the reader picked lives in state, never in a one-way attribute, so a
+  // re-render after an answer cannot wipe their choice.
+  let single = $state('');
+  let picks = $state<string[]>([]);
+  let typed = $state('');
+  let applied = $state(false);
   const choice = $derived(
     ['multiple-choice', 'multiple-select', 'true-false', 'find-bug'].includes(
       question.type,
     ),
+  );
+  // A saved answer only counts while it belongs to this revision of the question.
+  const saved = $derived(
+    stored && (!stored.sourceHash || stored.sourceHash === question.sourceHash)
+      ? stored
+      : null,
+  );
+  $effect(() => {
+    if (applied || !saved) return;
+    applied = true;
+    if (question.type === 'multiple-select') picks = [...saved.answer];
+    else single = saved.answer[0] ?? '';
+    typed = saved.answer[0] ?? '';
+  });
+  const fresh = $derived(result?.questionId === question.id ? result : null);
+  const feedback = $derived(
+    fresh
+      ? {
+          correct: !!fresh.correct,
+          message: fresh.message || '',
+          explanation: fresh.explanation || '',
+        }
+      : saved
+        ? {
+            correct: saved.correct,
+            message: saved.correct
+              ? 'إجابة صحيحة. إجابتك محفوظة على هذا الجهاز.'
+              : 'الإجابة غير صحيحة. أُضيف السؤال إلى قائمة المراجعة.',
+            explanation: saved.explanation,
+          }
+        : null,
   );
 </script>
 
@@ -36,9 +79,29 @@
   <form
     method="POST"
     action="?/answer"
-    use:enhance={() => {
+    use:enhance={({ formData }) => {
       busy = true;
-      return async ({ update }) => {
+      const submitted = formData.getAll('answer').map(String);
+      return async ({ result: outcome, update }) => {
+        if (outcome.type === 'success' && !signedIn) {
+          const data = outcome.data as {
+            questionId?: string;
+            correct?: boolean;
+            explanation?: string;
+          };
+          if (
+            data.questionId === question.id &&
+            typeof data.correct === 'boolean'
+          )
+            recordAnswer(lessonId, question.id, {
+              correct: data.correct,
+              answer: submitted,
+              explanation: data.explanation,
+              prompt: question.prompt,
+              lessonTitle,
+              sourceHash: question.sourceHash,
+            });
+        }
         await update({ reset: false });
         busy = false;
       };
@@ -55,15 +118,24 @@
             : 'اختر إجابة واحدة'}</legend
         >{#if question.type === 'multiple-select'}<p class="muted">
             اختر كل الإجابات الصحيحة.
-          </p>{/if}{#each question.options as option, i}<label
-            class="answer-option"
-            ><input
-              type={question.type === 'multiple-select' ? 'checkbox' : 'radio'}
-              name="answer"
-              value={i}
-              required={question.type !== 'multiple-select'}
-            /><span>{option}</span></label
-          >{/each}
+          </p>
+          {#each question.options as option, i}<label class="answer-option"
+              ><input
+                type="checkbox"
+                name="answer"
+                value={String(i)}
+                bind:group={picks}
+              /><span>{option}</span></label
+            >{/each}{:else}{#each question.options as option, i}<label
+              class="answer-option"
+              ><input
+                type="radio"
+                name="answer"
+                value={String(i)}
+                bind:group={single}
+                required
+              /><span>{option}</span></label
+            >{/each}{/if}
       </fieldset>{:else if question.type === 'reorder' || question.type === 'match'}<p
       >
         اكتب أرقام الاختيارات {question.type === 'reorder'
@@ -73,30 +145,27 @@
       <ol>
         {#each question.options as option}<li>{option}</li>{/each}
       </ol>
-      <label>إجابتك<input name="answer" required bind:value={answer} /></label
+      <label>إجابتك<input name="answer" required bind:value={typed} /></label
       >{:else}<label
-        >إجابتك<textarea name="answer" required bind:value={answer}
+        >إجابتك<textarea name="answer" required bind:value={typed}
         ></textarea></label
       >{/if}
     <div class="actions">
-      {#if signedIn}<button disabled={busy}
-          >{busy ? 'جارٍ الحفظ…' : 'تحقق من الإجابة'}</button
-        >{:else}<a class="button" href="/auth/github">سجّل الدخول للإجابة</a
-        >{/if}<button
-        type="button"
-        class="subtle"
-        onclick={() => (hint = !hint)}>تلميح</button
+      <button disabled={busy}
+        >{busy ? 'جارٍ التحقق…' : 'تحقق من الإجابة'}</button
+      ><button type="button" class="subtle" onclick={() => (hint = !hint)}
+        >تلميح</button
       >
     </div>
   </form>
   {#if hint}<p class="hint">
       {question.hints.join(' ')}
-    </p>{/if}{#if result?.questionId === question.id}<div
-      class:correct={result.correct}
+    </p>{/if}{#if feedback}<div
+      class:correct={feedback.correct}
       class="feedback"
       role="status"
     >
-      <strong>{result.message}</strong>
-      <p>{result.explanation}</p>
+      <strong>{feedback.message}</strong>
+      {#if feedback.explanation}<p>{feedback.explanation}</p>{/if}
     </div>{/if}
 </div>

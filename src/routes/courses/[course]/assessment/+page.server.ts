@@ -1,5 +1,5 @@
 import { error, fail } from '@sveltejs/kit';
-import { db, requireUser, digest } from '$lib/server/db';
+import { db, digest } from '$lib/server/db';
 import { publicQuestion } from '$lib/server/curriculum';
 import { scoreAnswer, percentage } from '$lib/scoring';
 import { validateCode } from '$lib/server/code-validation';
@@ -32,16 +32,23 @@ export const load = async ({ params, platform, locals }) => {
     )
     .bind(locals.user?.id || '', course.id)
     .all<{ score: number; created_at: string }>();
+  const titles = await database
+    .prepare('SELECT id,title FROM lessons WHERE course_id=?')
+    .bind(course.id)
+    .all<{ id: string; title: string }>();
   return {
     course,
     questions: questions.map(publicQuestion),
     revision: await digest(questions.map((q) => q.id + q.sourceHash).join('|')),
     history: history.results,
+    lessonTitles: Object.fromEntries(
+      titles.results.map((row) => [row.id, row.title]),
+    ),
   };
 };
 export const actions = {
   default: async ({ params, platform, locals, request }) => {
-    const user = requireUser(locals),
+    const user = locals.user,
       database = db(platform),
       questions = await exam(database, params.course),
       form = await request.formData();
@@ -76,7 +83,7 @@ export const actions = {
         )
         .bind(
           crypto.randomUUID(),
-          user.id,
+          user?.id || '',
           q.id,
           JSON.stringify(answer),
           correct ? 1 : 0,
@@ -87,12 +94,12 @@ export const actions = {
             .prepare(
               'UPDATE review_queue SET resolved_at=CURRENT_TIMESTAMP WHERE user_id=? AND question_id=?',
             )
-            .bind(user.id, q.id)
+            .bind(user?.id || '', q.id)
         : database
             .prepare(
               'INSERT INTO review_queue(user_id,question_id) VALUES(?,?) ON CONFLICT(user_id,question_id) DO UPDATE SET failures=failures+1,last_failed_at=CURRENT_TIMESTAMP,resolved_at=NULL',
             )
-            .bind(user.id, q.id),
+            .bind(user?.id || '', q.id),
     ]);
     statements.push(
       database
@@ -101,15 +108,21 @@ export const actions = {
         )
         .bind(
           crypto.randomUUID(),
-          user.id,
+          user?.id || '',
           params.course,
           score,
           questions.length,
         ),
     );
-    await database.batch(statements);
+    // Without an account the attempt stays on the device; the verdict, score and
+    // explanations are the same ones a signed-in reader gets.
+    if (user) await database.batch(statements);
     return {
-      message: `تم حفظ الاختبار: ${score}%. ${score >= 80 ? 'اجتزت اختبار الإتقان.' : 'راجع الموضوعات التي أخطأت فيها ثم حاول مرة أخرى.'}`,
+      guest: !user,
+      score,
+      message: user
+        ? `تم حفظ الاختبار: ${score}%. ${score >= 80 ? 'اجتزت اختبار الإتقان.' : 'راجع الموضوعات التي أخطأت فيها ثم حاول مرة أخرى.'}`
+        : `نتيجتك: ${score}%. ${score >= 80 ? 'اجتزت اختبار الإتقان.' : 'راجع الموضوعات التي أخطأت فيها ثم حاول مرة أخرى.'}`,
       results: results.map((r) => ({
         id: r.q.id,
         correct: r.correct,

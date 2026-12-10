@@ -3,9 +3,11 @@
   import '@fontsource-variable/manrope';
   import '../app.css';
   import { onMount } from 'svelte';
+  import { initProgress } from '$lib/local-progress';
   let { data, children } = $props();
   let dark = $state(false);
   onMount(() => {
+    initProgress();
     dark = localStorage.getItem('theme') === 'dark';
     document.documentElement.dataset.theme = dark ? 'dark' : 'light';
   });

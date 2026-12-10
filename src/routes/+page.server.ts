@@ -43,11 +43,22 @@ export const load = async ({ platform, locals }) => {
       )
       .bind(id)
       .first<{ id: string; title: string; section_id: string }>());
+  const published = await database
+    .prepare(
+      "SELECT id,course_id,title,position FROM lessons WHERE status='published'",
+    )
+    .all<{
+      id: string;
+      course_id: string;
+      title: string;
+      position: number;
+    }>();
   return {
     courses: catalog,
     stats,
     review: review?.count || 0,
     recent: recent.results,
     next,
+    published: published.results,
   };
 };
