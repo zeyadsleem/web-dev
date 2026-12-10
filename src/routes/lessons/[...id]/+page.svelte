@@ -2,14 +2,63 @@
   import { statusLabel, arabicSource } from '$lib/arabic';
   import { enhance } from '$app/forms';
   import { onMount } from 'svelte';
+  import { get } from 'svelte/store';
   import { afterNavigate, disableScrollHandling } from '$app/navigation';
   import Blocks from '$lib/components/Blocks.svelte';
   import Question from '$lib/components/Question.svelte';
+  import {
+    initProgress,
+    markCompleted,
+    localProgress,
+    savePosition,
+    passedIds,
+  } from '$lib/local-progress';
   let { data, form } = $props();
   let mounted = $state(false);
+  let completeMessage = $state('');
+  const local = $derived($localProgress.lessons[data.lesson.id]);
+  const hashes = $derived(
+    Object.fromEntries(
+      data.lesson.questions.map((q) => [q.id, q.sourceHash] as const),
+    ),
+  );
+  const localPassed = $derived(
+    passedIds($localProgress, data.lesson.id, hashes),
+  );
+  const passedCount = $derived(
+    data.user ? data.passed.length : localPassed.size,
+  );
+  const completed = $derived(
+    data.progress?.status === 'completed' ||
+      (!data.user && !!local?.completedAt),
+  );
   onMount(() => {
     mounted = true;
+    initProgress();
+    if (data.user || location.hash) return;
+    // A returning reader picks up where the device remembers, with no session.
+    const saved = get(localProgress).lessons[data.lesson.id];
+    const element = saved?.sectionId
+      ? document.getElementById(saved.sectionId)
+      : null;
+    if (!element) return;
+    disableScrollHandling();
+    requestAnimationFrame(() =>
+      window.scrollTo(
+        0,
+        element.getBoundingClientRect().top + window.scrollY + saved.offset,
+      ),
+    );
   });
+  function completeLesson() {
+    const graded = data.lesson.questions;
+    if (localPassed.size < graded.length) {
+      completeMessage = `أجب عن كل أسئلة الاختبار بشكل صحيح قبل إكمال الدرس (${localPassed.size}/${graded.length}).`;
+      return;
+    }
+    markCompleted(data.lesson.id);
+    completeMessage = 'اكتمل الدرس. التقدم محفوظ على هذا الجهاز.';
+  }
   let playground =
     $state<typeof import('$lib/components/Playground.svelte').default>();
   const index = $derived(
@@ -39,8 +88,8 @@
     }
   });
   $effect(() => {
-    const lessonId = data.lesson.id;
-    if (!data.user) return;
+    const lessonId = data.lesson.id,
+      signedIn = !!data.user;
     let timer: ReturnType<typeof setTimeout>;
     const payload = () => {
       const sections = [
@@ -57,9 +106,21 @@
           })
         : null;
     };
+    const remember = (body: string) => {
+      const position = JSON.parse(body) as {
+        sectionId: string;
+        offset: number;
+      };
+      savePosition(lessonId, position.sectionId, position.offset);
+    };
     const save = async () => {
       const body = payload();
       if (!body) return;
+      if (!signedIn) {
+        remember(body);
+        saveStatus = 'تم حفظ مكان القراءة على هذا الجهاز';
+        return;
+      }
       try {
         const response = await fetch('/api/position', {
           method: 'POST',
@@ -80,7 +141,9 @@
     };
     const leave = () => {
       const body = payload();
-      if (body) navigator.sendBeacon('/api/position', body);
+      if (!body) return;
+      if (signedIn) navigator.sendBeacon('/api/position', body);
+      else remember(body);
     };
     timer = setTimeout(save, 1500);
     window.addEventListener('scroll', scroll, { passive: true });
@@ -143,9 +206,14 @@
           blocks={section.blocks}
         />{#each data.lesson.questions.filter((q) => q.sectionId === section.id) as question}<Question
             {question}
+            lessonId={data.lesson.id}
+            lessonTitle={data.lesson.title}
             signedIn={!!data.user}
             result={form}
-            passed={data.passed.includes(question.id)}
+            stored={local?.answers[question.id]}
+            passed={data.user
+              ? data.passed.includes(question.id)
+              : localPassed.has(question.id)}
           />{/each}{#if data.user}<form
             method="POST"
             action="?/bookmark"
@@ -169,24 +237,24 @@
     <section class="completion">
       <p class="eyebrow">تقييم الدرس</p>
       <h2>
-        {data.progress?.status === 'completed'
-          ? 'أكملت الدرس. أحسنت!'
-          : 'جاهز للخطوة التالية؟'}
+        {completed ? 'أكملت الدرس. أحسنت!' : 'جاهز للخطوة التالية؟'}
       </h2>
       <p>
         {data.lesson.questions.length
-          ? `${data.passed.length} من ${data.lesson.questions.length} سؤالًا تمت الإجابة عنها بشكل صحيح.`
+          ? `${passedCount} من ${data.lesson.questions.length} سؤالًا تمت الإجابة عنها بشكل صحيح.`
           : 'لا يوجد اختبار معتمد لهذا الدرس. يمكنك إكماله بعد دراسة المحتوى.'}
       </p>
-      {#if data.user && data.lesson.status === 'published'}<form
-          method="POST"
-          action="?/complete"
-          use:enhance
-        >
-          <button>أكمل الدرس واحفظ التقدم ✓</button>
-        </form>{:else if !data.user}<a class="button" href="/auth/github"
-          >سجّل الدخول لحفظ التقدم</a
-        >{/if}{#if next}<a class="back" href={'/lessons/' + next.id}
+      {#if data.lesson.status === 'published'}{#if data.user}<form
+            method="POST"
+            action="?/complete"
+            use:enhance
+          >
+            <button>أكمل الدرس واحفظ التقدم ✓</button>
+          </form>{:else}<button onclick={completeLesson}
+            >أكمل الدرس واحفظ التقدم ✓</button
+          >{/if}{/if}{#if completeMessage}<p class="feedback" role="status">
+          {completeMessage}
+        </p>{/if}{#if next}<a class="back" href={'/lessons/' + next.id}
           >التالي: {next.title} →</a
         >{/if}
     </section>
@@ -205,6 +273,8 @@
         >{/each}
     </nav>
     <p class="muted" role="status">{saveStatus}</p>
-    <p class="muted">{statusLabel(data.progress?.status)}</p>
+    <p class="muted">
+      {statusLabel(completed ? 'completed' : data.progress?.status)}
+    </p>
   </aside>
 </div>

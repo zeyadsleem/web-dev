@@ -1,6 +1,9 @@
 <script lang="ts">
   import { enhance } from '$app/forms';
+  import { onMount } from 'svelte';
+  import { initProgress, recordAttempts } from '$lib/local-progress';
   let { data, form } = $props();
+  onMount(initProgress);
 </script>
 
 <svelte:head
@@ -16,7 +19,34 @@
     إلى قائمة المراجعة.
   </p>
   {#if form?.message}<p class="feedback" role="status">{form.message}</p>{/if}
-  <form method="POST" use:enhance>
+  <form
+    method="POST"
+    use:enhance={({ formData }) =>
+      async ({ result, update }) => {
+        if (result.type === 'success' && result.data?.guest) {
+          const graded = new Map<string, boolean>(
+            (
+              (result.data.results ?? []) as { id: string; correct: boolean }[]
+            ).map((r) => [r.id, r.correct] as const),
+          );
+          recordAttempts(
+            data.questions
+              .filter((q) => graded.has(q.id))
+              .map((q) => ({
+                lessonId: q.lessonId,
+                questionId: q.id,
+                correct: !!graded.get(q.id),
+                answer: formData.getAll(q.id).map(String),
+                explanation: '',
+                prompt: q.prompt,
+                lessonTitle: data.lessonTitles[q.lessonId] || q.lessonId,
+                sourceHash: q.sourceHash,
+              })),
+          );
+        }
+        await update();
+      }}
+  >
     <input
       type="hidden"
       name="revision"
@@ -48,10 +78,8 @@
             >
               {result.correct ? 'إجابة صحيحة' : 'تحتاج إلى مراجعة'} · {result.explanation}
             </p>{/each}{/if}
-      </section>{/each}{#if data.user && data.questions.length}<button
+      </section>{/each}{#if data.questions.length}<button
         >سلّم اختبار الكورس</button
-      >{:else if !data.user}<a class="button" href="/auth/github"
-        >سجّل الدخول لبدء الاختبار</a
       >{/if}
   </form>
   {#if data.history.length}<h2>المحاولات السابقة</h2>

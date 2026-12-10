@@ -1,10 +1,60 @@
 <script lang="ts">
   import { statusLabel, arabicSource } from '$lib/arabic';
   import { percentage } from '$lib/scoring';
+  import { onMount } from 'svelte';
+  import {
+    answerStats,
+    completedLessonIds,
+    initProgress,
+    localProgress,
+    reviewItems,
+  } from '$lib/local-progress';
   let { data } = $props();
   let sourceOrder = $state(false);
-  const total = $derived(data.courses.reduce((n, c) => n + c.total, 0));
-  const completed = $derived(data.courses.reduce((n, c) => n + c.completed, 0));
+  onMount(initProgress);
+  const localCompleted = $derived(completedLessonIds($localProgress));
+  const localStats = $derived(answerStats($localProgress));
+  const localReview = $derived(reviewItems($localProgress).length);
+  const published = $derived(data.published);
+  const total = $derived(
+    data.user
+      ? data.courses.reduce((n, c) => n + c.total, 0)
+      : published.length,
+  );
+  const completed = $derived(
+    data.user
+      ? data.courses.reduce((n, c) => n + c.completed, 0)
+      : published.filter((l) => localCompleted.has(l.id)).length,
+  );
+  const completedIn = (courseId: string) =>
+    data.user
+      ? data.courses.find((c) => c.id === courseId)?.completed || 0
+      : published.filter(
+          (l) => l.course_id === courseId && localCompleted.has(l.id),
+        ).length;
+  const answered = $derived(
+    data.user ? data.stats?.answered || 0 : localStats.answered,
+  );
+  const correct = $derived(
+    data.user ? data.stats?.correct || 0 : localStats.correct,
+  );
+  const review = $derived(data.user ? data.review : localReview);
+  // Without an account the next lesson comes from what this device finished.
+  const next = $derived.by(() => {
+    if (data.user) return data.next;
+    const byCourse = new Map(data.courses.map((c) => [c.id, c]));
+    const path = [...published].sort((a, b) => {
+      const left = byCourse.get(a.course_id),
+        right = byCourse.get(b.course_id);
+      return (
+        (left?.pathOrder ?? Number.MAX_SAFE_INTEGER) -
+          (right?.pathOrder ?? Number.MAX_SAFE_INTEGER) ||
+        (left?.sourceOrder ?? 0) - (right?.sourceOrder ?? 0) ||
+        a.position - b.position
+      );
+    });
+    return path.find((l) => !localCompleted.has(l.id)) ?? null;
+  });
   const ordered = $derived(
     sourceOrder
       ? [...data.courses].sort((a, b) => a.sourceOrder - b.sourceOrder)
@@ -46,25 +96,22 @@
       >
     </div>
     <div>
-      <strong>{data.stats?.answered || 0}</strong><span
-        >أسئلة تمت الإجابة عنها</span
-      >
+      <strong>{answered}</strong><span>أسئلة تمت الإجابة عنها</span>
     </div>
     <div>
-      <strong
-        >{data.stats?.answered
-          ? percentage(data.stats.correct, data.stats.answered) + '%'
-          : '—'}</strong
+      <strong>{answered ? percentage(correct, answered) + '%' : '—'}</strong
       ><span>دقة الإجابات</span>
     </div>
   </div>
   <div class="dashboard-grid">
     <div>
-      {#if data.next}<section class="continue">
-          <p class="eyebrow">{data.user ? 'خطوتك التالية' : 'ابدأ هنا'}</p>
+      {#if next}<section class="continue">
+          <p class="eyebrow">
+            {data.user || completed ? 'خطوتك التالية' : 'ابدأ هنا'}
+          </p>
           <div>
-            <h2>{data.next.title}</h2>
-            <a class="button" href={'/lessons/' + data.next.id}
+            <h2>{next.title}</h2>
+            <a class="button" href={'/lessons/' + next.id}
               >{completed ? 'كمّل التعلّم' : 'افتح الدرس'}
               <span>↗</span></a
             >
@@ -72,7 +119,7 @@
           <p>
             تعلّم بالسرعة المناسبة لك. {data.user
               ? 'يتم حفظ تقدّمك أثناء التعلّم.'
-              : 'سجّل الدخول لحفظ إجاباتك ومكان القراءة.'}
+              : 'يُحفظ تقدّمك على هذا الجهاز، بدون حساب.'}
           </p>
         </section>{/if}
       <div class="section-heading">
@@ -94,8 +141,8 @@
                 >{course.description}</span
               ></span
             ><span class="course-meta"
-              >{course.completed} / {course.total} درسًا<progress
-                value={course.completed}
+              >{completedIn(course.id)} / {course.total} درسًا<progress
+                value={completedIn(course.id)}
                 max={course.total || 1}
                 aria-label={course.title + ' — التقدم'}
               ></progress>{#if course.pathOrder === null}<small
@@ -110,13 +157,11 @@
         <span class="eyebrow">ثبّت معلوماتك</span>
         <h2>مراجعة بسيطة<br />تفرق كتير.</h2>
         <p>
-          {data.review
-            ? `${data.review} سؤالًا جاهزًا لمحاولة جديدة.`
+          {review
+            ? `${review} سؤالًا جاهزًا لمحاولة جديدة.`
             : 'الأسئلة التي تخطئ فيها تظهر هنا لتجربها من جديد.'}
         </p>
-        <a href={data.user ? '/review' : '/auth/github'}
-          >{data.user ? 'راجع أخطاءك' : 'سجّل الدخول وابدأ'} →</a
-        >
+        <a href="/review">{review ? 'راجع أخطاءك' : 'ابدأ التدريب'} →</a>
       </section>
       <section>
         <h3>آخر نشاط</h3>

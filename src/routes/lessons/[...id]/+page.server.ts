@@ -30,8 +30,11 @@ export const load = async ({ params, platform, locals }) => {
   };
 };
 export const actions = {
+  // Grading runs on the server for everyone. A signed-in reader also gets the
+  // attempt written to D1; a reader without an account gets the same verdict,
+  // explanation and score, and the browser keeps the progress on the device.
   answer: async ({ params, request, locals, platform }) => {
-    const user = requireUser(locals),
+    const user = locals.user,
       database = db(platform),
       form = await request.formData(),
       content = await lesson(database, params.id);
@@ -55,43 +58,49 @@ export const actions = {
         message: 'استخدم ساحة الأكواد للتحقق من هذا التحدي.',
       });
     }
-    await database.batch([
-      database
-        .prepare(
-          'INSERT INTO question_attempts(id,user_id,question_id,answer,correct,source_hash) VALUES (?,?,?,?,?,?)',
-        )
-        .bind(
-          crypto.randomUUID(),
-          user.id,
-          question.id,
-          JSON.stringify(answer),
-          correct ? 1 : 0,
-          content.hash,
-        ),
-      database
-        .prepare(
-          'INSERT INTO lesson_progress(user_id,lesson_id,section_id) VALUES (?,?,?) ON CONFLICT(user_id,lesson_id) DO UPDATE SET last_activity=CURRENT_TIMESTAMP',
-        )
-        .bind(user.id, params.id, question.sectionId),
-      correct
-        ? database
-            .prepare(
-              'UPDATE review_queue SET resolved_at=CURRENT_TIMESTAMP WHERE user_id=? AND question_id=?',
-            )
-            .bind(user.id, question.id)
-        : database
-            .prepare(
-              'INSERT INTO review_queue(user_id,question_id) VALUES (?,?) ON CONFLICT(user_id,question_id) DO UPDATE SET failures=failures+1,last_failed_at=CURRENT_TIMESTAMP,resolved_at=NULL',
-            )
-            .bind(user.id, question.id),
-    ]);
+    if (user)
+      await database.batch([
+        database
+          .prepare(
+            'INSERT INTO question_attempts(id,user_id,question_id,answer,correct,source_hash) VALUES (?,?,?,?,?,?)',
+          )
+          .bind(
+            crypto.randomUUID(),
+            user.id,
+            question.id,
+            JSON.stringify(answer),
+            correct ? 1 : 0,
+            content.hash,
+          ),
+        database
+          .prepare(
+            'INSERT INTO lesson_progress(user_id,lesson_id,section_id) VALUES (?,?,?) ON CONFLICT(user_id,lesson_id) DO UPDATE SET last_activity=CURRENT_TIMESTAMP',
+          )
+          .bind(user.id, params.id, question.sectionId),
+        correct
+          ? database
+              .prepare(
+                'UPDATE review_queue SET resolved_at=CURRENT_TIMESTAMP WHERE user_id=? AND question_id=?',
+              )
+              .bind(user.id, question.id)
+          : database
+              .prepare(
+                'INSERT INTO review_queue(user_id,question_id) VALUES (?,?) ON CONFLICT(user_id,question_id) DO UPDATE SET failures=failures+1,last_failed_at=CURRENT_TIMESTAMP,resolved_at=NULL',
+              )
+              .bind(user.id, question.id),
+      ]);
     return {
       questionId: question.id,
       correct,
       explanation: question.explanation,
+      guest: !user,
       message: correct
-        ? 'إجابة صحيحة. تم حفظ إجابتك.'
-        : 'الإجابة غير صحيحة. أُضيف السؤال إلى قائمة المراجعة.',
+        ? user
+          ? 'إجابة صحيحة. تم حفظ إجابتك.'
+          : 'إجابة صحيحة. إجابتك محفوظة على هذا الجهاز.'
+        : user
+          ? 'الإجابة غير صحيحة. أُضيف السؤال إلى قائمة المراجعة.'
+          : 'الإجابة غير صحيحة. السؤال محفوظ للمراجعة على هذا الجهاز.',
     };
   },
   bookmark: async ({ params, request, locals, platform }) => {
