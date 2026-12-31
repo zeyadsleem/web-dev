@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مسار التعلّم · معمل التعلّم</title>
+<meta name="description" content="منهج تطوير الويب كاملًا بالعربية، في مكان واحد. اقرأ، جرّب، وثبّت معلوماتك.">
+<style>
+:root{--bg:#faf7f0;--surface:#fff;--text:#1f170e;--muted:#6b5d4f;--accent:#b7791f;--border:#e7dcc8;--ok:#1a7f37;--bad:#b3261e;--code:#171310}
+@media(prefers-color-scheme:dark){:root{--bg:#14100c;--surface:#201913;--text:#f3ead9;--muted:#b8a88f;--accent:#e0a83e;--border:#3a2e20;--ok:#4cc38a;--bad:#ff8a80;--code:#0d0a07}}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.8}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);padding:.6rem 1rem;display:flex;gap:1rem;align-items:center;z-index:5}
+header .brand{font-weight:800;color:var(--text);font-size:1.05rem}
+main{max-width:860px;margin:0 auto;padding:1rem 1rem 4rem}
+.hero h1{font-size:clamp(1.7rem,6vw,2.6rem);line-height:1.35;margin:.8rem 0 .3rem}
+.muted{color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:.7rem;margin:1.2rem 0}
+.stat{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:.8rem}
+.stat b{font-size:1.4rem;display:block}
+.bar{height:10px;background:var(--border);border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:var(--accent);width:0}
+.search{width:100%;padding:.8rem 1rem;border:1px solid var(--border);border-radius:12px;background:var(--surface);color:var(--text);font-size:1rem;margin:.6rem 0 1rem}
+.card{display:block;background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:1rem;margin:.7rem 0;color:var(--text)}
+.card:hover{text-decoration:none;border-color:var(--accent)}
+.card h3{margin:.1rem 0}.num{color:var(--accent);font-weight:800}
+.lesson-row{display:flex;justify-content:space-between;gap:.8rem;align-items:center}
+.done{color:var(--ok);font-weight:700;white-space:nowrap}
+article{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:1.2rem;margin-top:1rem}
+article img{max-width:100%;height:auto;border-radius:10px}
+article pre{background:var(--code);color:#f3ead9;padding:1rem;border-radius:12px;overflow:auto;direction:ltr;text-align:left;line-height:1.55}
+article code{font-family:ui-monospace,Consolas,monospace;font-size:.9em}
+article table{border-collapse:collapse;width:100%;overflow:auto;display:block}
+article th,article td{border:1px solid var(--border);padding:.45rem .6rem}
+.callout{border-inline-start:4px solid var(--accent);background:var(--bg);padding:.8rem 1rem;border-radius:10px;margin:1rem 0}
+iframe.embed{width:100%;height:380px;border:1px solid var(--border);border-radius:12px;background:#fff}
+.q{border:1px solid var(--border);border-radius:14px;padding:1rem;margin:1rem 0;background:var(--bg)}
+.q label{display:block;padding:.45rem .6rem;border-radius:8px;cursor:pointer}
+.q label:hover{background:var(--surface)}
+button{background:var(--accent);color:#fff;border:0;border-radius:10px;padding:.65rem 1.2rem;font-size:1rem;cursor:pointer;min-height:44px}
+button.secondary{background:var(--surface);color:var(--text);border:1px solid var(--border)}
+.feedback{margin-top:.6rem;font-weight:700}.feedback.ok{color:var(--ok)}.feedback.bad{color:var(--bad)}
+.navrow{display:flex;justify-content:space-between;gap:.7rem;margin:1.2rem 0;flex-wrap:wrap}
+footer{color:var(--muted);text-align:center;padding:2rem 1rem;font-size:.9rem}
+@media(max-width:420px){main{padding:.7rem .7rem 3rem}article{padding:.9rem}}
+</style>
+</head>
+<body>
+<header><a class="brand" href="#/">معمل التعلّم</a><a href="#/">مسار التعلّم</a></header>
+<main id="app"><p class="muted">جارٍ التحميل…</p></main>
+<footer>المحتوى مترجم من منهج web.dev · تقدّمك يُحفظ على هذا الجهاز، بدون حساب.</footer>
+<script>
+const app=document.getElementById('app');
+const KEY='learn-lab-progress-v1';
+const store=()=>{try{return JSON.parse(localStorage.getItem(KEY))||{done:{},answers:{}}}catch(e){return{done:{},answers:{}}}};
+const save=s=>localStorage.setItem(KEY,JSON.stringify(s));
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let INDEX=null;const cache={};
+async function loadIndex(){if(!INDEX)INDEX=await(await fetch('data/index.json')).json();return INDEX}
+async function loadCourse(id){if(!cache[id])cache[id]=await(await fetch('data/'+id+'.json')).json();return cache[id]}
+function stats(){const s=store();const total=INDEX.courses.reduce((a,c)=>a+c.lessonCount,0);
+ const done=INDEX.courses.reduce((a,c)=>a+c.lessons.filter(l=>l.status==='published'&&s.done[l.id]).length,0);
+ const coursesDone=INDEX.courses.filter(c=>c.lessons.filter(l=>l.status==='published').every(l=>s.done[l.id])).length;
+ const ans=Object.values(s.answers);const correct=ans.filter(a=>a.correct).length;
+ return{total,done,coursesDone,answered:ans.length,acc:ans.length?Math.round(correct/ans.length*100)+'%':'—',pct:total?Math.round(done/total*100):0}}
+async function home(){
+ await loadIndex();const st=stats();const s=store();
+ const next=(()=>{for(const c of INDEX.courses){const l=c.lessons.find(l=>l.status==='published'&&!s.done[l.id]);if(l)return{c,l}}return null})();
+ app.innerHTML=`<section class="hero"><h1>كل درس جديد. يفتح لك بابًا جديدًا.</h1>
+ <p>اقرأ، جرّب، وثبّت معلوماتك. منهج تطوير الويب كاملًا بالعربية، في مكان واحد.</p>
+ <div class="bar" role="progressbar" aria-valuenow="${st.pct}"><i style="width:${st.pct}%"></i></div>
+ <p class="muted"><b>${st.pct}%</b> من المنهج الكامل · اكتملت ${st.done} من ${st.total} درسًا</p>
+ <div class="stats">
+  <div class="stat"><b dir="ltr">${st.coursesDone} / ${INDEX.courses.length}</b>كورسات مكتملة</div>
+  <div class="stat"><b dir="ltr">${st.done} / ${st.total}</b>دروس مكتملة</div>
+  <div class="stat"><b>${st.answered}</b>أسئلة تمت الإجابة عنها</div>
+  <div class="stat"><b>${st.acc}</b>دقة الإجابات</div></div>
+ ${next?`<div class="card"><h3>${esc(next.l.title)}</h3><p class="muted">تعلّم بالسرعة المناسبة لك. يُحفظ تقدّمك على هذا الجهاز، بدون حساب.</p><a href="#/lesson/${encodeURIComponent(next.l.id)}"><button>افتح الدرس ↗</button></a></div>`:''}
+ <h2>مسار تعلّمك</h2>
+ <input class="search" id="q" type="search" placeholder="ابحث في الدروس…" aria-label="ابحث في الدروس">
+ <div id="results"></div>
+ <div id="courses">${INDEX.courses.map((c,i)=>{const d=c.lessons.filter(l=>l.status==='published'&&s.done[l.id]).length;
+  return `<a class="card" href="#/course/${c.id}"><span class="num">${String(i+1).padStart(2,'0')}</span><h3>${esc(c.title)}</h3><p class="muted">${esc(c.description)}</p><p>${d} / ${c.lessonCount} درسًا ↗</p></a>`}).join('')}</div></section>`;
+ const q=document.getElementById('q'),res=document.getElementById('results');
+ q.addEventListener('input',()=>{const v=q.value.trim();if(v.length<2){res.innerHTML='';return}
+  const hits=[];for(const c of INDEX.courses)for(const l of c.lessons)if(l.title.includes(v))hits.push({c,l});
+  res.innerHTML=hits.slice(0,30).map(({c,l})=>`<a class="card lesson-row" href="#/lesson/${encodeURIComponent(l.id)}"><span>${esc(l.title)} <span class="muted">· ${esc(c.title)}</span></span>${s.done[l.id]?'<span class="done">مكتمل ✓</span>':''}</a>`).join('')||'<p class="muted">لا نتائج.</p>'});
+}
+async function course(id){
+ await loadIndex();const c=INDEX.courses.find(x=>x.id===id);if(!c)return notFound();
+ const s=store();const d=c.lessons.filter(l=>l.status==='published'&&s.done[l.id]).length;
+ app.innerHTML=`<p><a href="#/">← مسار التعلّم</a></p><h1>${esc(c.title)}</h1><p class="muted">${esc(c.description)}</p>
+ <p>${d} / ${c.lessonCount} درسًا مكتملًا · ${c.questionCount} سؤالًا</p>
+ ${c.lessons.map(l=>l.status==='published'
+   ?`<a class="card lesson-row" href="#/lesson/${encodeURIComponent(l.id)}"><span>${esc(l.title)}</span>${s.done[l.id]?'<span class="done">مكتمل ✓</span>':'<span>↗</span>'}</a>`
+   :`<div class="card lesson-row"><span>${esc(l.title)}</span><span class="muted">قريبًا</span></div>`).join('')}`;
+ window.scrollTo(0,0);
+}
+function block(b){
+ switch(b.type){
+  case 'paragraph':return b.html||`<p>${esc(b.text)}</p>`;
+  case 'list':return b.html||`<p>${esc(b.text)}</p>`;
+  case 'table':return b.html||`<p>${esc(b.text)}</p>`;
+  case 'callout':return `<div class="callout">${b.html||esc(b.text)}</div>`;
+  case 'code':return `<pre dir="ltr"><code>${esc(b.text)}</code></pre>`;
+  case 'image':return `<figure><img loading="lazy" src="${esc(b.url)}" alt="${esc(b.alt||b.text||'')}"><figcaption class="muted">${esc(b.text||'')}</figcaption></figure>`;
+  case 'embed':return `<p><button class="secondary" onclick="this.outerHTML='<iframe class=embed loading=lazy allowfullscreen src=&quot;${esc(b.url)}&quot; title=&quot;${esc(b.text||'embed')}&quot;></iframe>'">تشغيل المثال التفاعلي</button></p>`;
+  default:return b.html||`<p>${esc(b.text||'')}</p>`;
+ }
+}
+async function lesson(id){
+ await loadIndex();const courseId=id.split('/')[0];
+ const data=await loadCourse(courseId);const idx=data.lessons.findIndex(l=>l.id===id);
+ if(idx<0)return notFound();const l=data.lessons[idx];const s=store();
+ const pub=data.lessons.filter(x=>x.status==='published');
+ const pi=pub.findIndex(x=>x.id===id);const prev=pub[pi-1],next=pub[pi+1];
+ app.innerHTML=`<p><a href="#/course/${courseId}">← ${esc(data.course.title)}</a></p>
+ <h1>${esc(l.title)}</h1><p class="muted">${esc(l.description||'')}</p>
+ <p><a href="${esc(l.url)}" target="_blank" rel="noopener">المصدر على web.dev ↗</a></p>
+ <article>${l.sections.map(sec=>`<section id="${esc(sec.id)}"><h2>${esc(sec.title)}</h2>${sec.blocks.map(block).join('')}</section>`).join('')}</article>
+ ${l.questions.length?`<h2>ثبّت معلوماتك (${l.questions.length})</h2>`+l.questions.map((q,qi)=>`
+  <div class="q" data-q="${esc(q.id)}"><p><b>${qi+1}.</b> ${esc(q.prompt)}</p>
+  ${q.options.map((o,oi)=>`<label><input type="${q.type==='multiple-select'?'checkbox':'radio'}" name="q${qi}" value="${oi}"> ${esc(o)}</label>`).join('')}
+  <button data-check="${qi}">تحقق</button><div class="feedback" id="fb${qi}"></div></div>`).join(''):''}
+ <div class="navrow">
+  ${prev?`<a href="#/lesson/${encodeURIComponent(prev.id)}"><button class="secondary">← الدرس السابق</button></a>`:'<span></span>'}
+  <button id="complete">${s.done[l.id]?'مكتمل ✓ (اضغط للإلغاء)':'أنهيت الدرس ✓'}</button>
+  ${next?`<a href="#/lesson/${encodeURIComponent(next.id)}"><button class="secondary">الدرس التالي →</button></a>`:'<span></span>'}
+ </div>`;
+ document.getElementById('complete').onclick=()=>{const st=store();if(st.done[l.id])delete st.done[l.id];else st.done[l.id]=Date.now();save(st);lesson(id)};
+ app.querySelectorAll('[data-check]').forEach(btn=>btn.onclick=()=>{
+  const qi=+btn.dataset.check,q=l.questions[qi];
+  const chosen=[...app.querySelectorAll(`input[name=q${qi}]:checked`)].map(i=>i.value).sort();
+  const ans=[...q.answer].map(String).sort();
+  const ok=JSON.stringify(chosen)===JSON.stringify(ans);
+  const st=store();st.answers[q.id]={correct:ok,at:Date.now()};save(st);
+  const fb=document.getElementById('fb'+qi);
+  fb.className='feedback '+(ok?'ok':'bad');
+  fb.innerHTML=(ok?'إجابة صحيحة ✓':'إجابة غير صحيحة ✗')+(q.explanation?`<div class="muted" style="font-weight:400">${esc(q.explanation)}</div>`:'');
+ });
+ window.scrollTo(0,0);
+}
+function notFound(){app.innerHTML='<h1>غير موجود</h1><p><a href="#/">ارجع لمسار التعلّم</a></p>'}
+async function route(){
+ const h=location.hash.replace(/^#\/?/,'');
+ try{
+  if(!h)return home();
+  const [kind,...rest]=h.split('/');
+  if(kind==='course')return course(rest.join('/'));
+  if(kind==='lesson')return lesson(decodeURIComponent(rest.join('/')));
+  return notFound();
+ }catch(e){app.innerHTML='<h1>حدث خطأ</h1><p class="muted">'+esc(e.message)+'</p>'}
+}
+addEventListener('hashchange',route);route();
+</script>
+</body>
+</html>
